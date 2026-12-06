@@ -26,8 +26,16 @@ export interface Job {
   skills: string[];
 }
 
+export interface Metric {
+  value: LocalizedField;
+  label: LocalizedField;
+}
+
 export interface Project {
   slug: string;
+  kind?: "case-study" | "project";
+  org?: string;
+  metrics?: Metric[];
   title: LocalizedField;
   description: LocalizedField;
   fullDescription: { en: string[]; pt: string[] };
@@ -56,20 +64,43 @@ export interface Certification {
   url: string;
 }
 
+export interface Diagram {
+  src: { en: string; pt: string };
+  alt: LocalizedField;
+  caption: LocalizedField;
+}
+
+export interface Track {
+  title: string;
+  artist: string;
+  src: string;
+  license: string;
+  creditUrl?: string;
+}
+
+export type UiKey =
+  | "themeToLight" | "themeToDark" | "language" | "menuOpen" | "menuClose"
+  | "player" | "play" | "pause" | "next" | "volume" | "mute" | "unmute" | "dagSuccess";
+
 export interface RawContent {
   nav: {
-    about: LocalizedField;
+    work: LocalizedField;
+    howIBuild: LocalizedField;
     experience: LocalizedField;
-    projects: LocalizedField;
-    education: LocalizedField;
     contact: LocalizedField;
   };
   hero: {
     role: LocalizedField;
+    headline: LocalizedField;
+    badge: LocalizedField;
     cta: LocalizedField;
     downloadCv: LocalizedField;
     photo: string;
     cvPath: { en: string; pt: string };
+  };
+  impact: {
+    title: LocalizedField;
+    items: Metric[];
   };
   about: {
     title: LocalizedField;
@@ -108,4 +139,13 @@ export interface RawContent {
     linkedin: string;
     github: string;
   };
+  howIBuild: {
+    title: LocalizedField;
+    intro: LocalizedField;
+    diagrams: Diagram[];
+  };
+  audio: {
+    tracks: Track[];
+  };
+  ui: Record<UiKey, LocalizedField>;
 }

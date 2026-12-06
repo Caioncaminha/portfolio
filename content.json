@@ -1,108 +1,633 @@
 {
   "nav": {
-    "about":      { "en": "About",      "pt": "Sobre" },
-    "experience": { "en": "Experience", "pt": "Experiência" },
-    "projects":   { "en": "Projects",   "pt": "Projetos" },
-    "education":  { "en": "Education",  "pt": "Educação" },
-    "contact":    { "en": "Contact Me", "pt": "Contato" }
+    "work": {
+      "en": "Work",
+      "pt": "Trabalhos"
+    },
+    "howIBuild": {
+      "en": "How I build",
+      "pt": "Como eu construo"
+    },
+    "experience": {
+      "en": "Experience",
+      "pt": "Experiência"
+    },
+    "contact": {
+      "en": "Contact",
+      "pt": "Contato"
+    }
   },
   "hero": {
-    "role":       { "en": "Software Engineering Student | Specializing in Data Engineering", "pt": "Estudante de Engenharia de Software | Especializando em Engenharia de Dados" },
-    "cta":        { "en": "Contact Me", "pt": "Contato" },
-    "downloadCv": { "en": "Download CV", "pt": "Currículo" },
+    "role": {
+      "en": "Data Engineer",
+      "pt": "Engenheiro de Dados"
+    },
+    "headline": {
+      "en": "I turn messy data into pipelines that are boring, reliable and on time.",
+      "pt": "Transformo dados bagunçados em pipelines chatos, confiáveis e no horário."
+    },
+    "badge": {
+      "en": "now running",
+      "pt": "rodando agora"
+    },
+    "cta": {
+      "en": "Contact",
+      "pt": "Contato"
+    },
+    "downloadCv": {
+      "en": "Download CV",
+      "pt": "Currículo"
+    },
     "photo": "/images/hero/fotoldin.png",
     "cvPath": {
       "en": "/cv/en_curriculo_caio_nascimento_caminha.pdf",
       "pt": "/cv/pt_curriculo_caio_nascimento_caminha.pdf"
     }
   },
+  "impact": {
+    "title": {
+      "en": "Impact",
+      "pt": "Impacto"
+    },
+    "items": [
+      {
+        "value": {
+          "en": "25 bn+",
+          "pt": "25 bi+"
+        },
+        "label": {
+          "en": "rows in the Bronze layer of the pipelines I lead (4.3 TB+)",
+          "pt": "linhas na camada Bronze dos pipelines que lidero (4,3 TB+)"
+        }
+      },
+      {
+        "value": {
+          "en": "130 M+",
+          "pt": "130 mi+"
+        },
+        "label": {
+          "en": "rows landed per day",
+          "pt": "linhas novas por dia"
+        }
+      },
+      {
+        "value": {
+          "en": "~2.8 bn",
+          "pt": "~2,8 bi"
+        },
+        "label": {
+          "en": "rows reconciled to the exact row at go-live",
+          "pt": "linhas conferidas na linha exata na virada"
+        }
+      },
+      {
+        "value": {
+          "en": "97%+",
+          "pt": "97%+"
+        },
+        "label": {
+          "en": "run success across 34 production DAGs (last 30 days)",
+          "pt": "de execuções com sucesso em 34 DAGs de produção (últimos 30 dias)"
+        }
+      },
+      {
+        "value": {
+          "en": "< 30 min",
+          "pt": "< 30 min"
+        },
+        "label": {
+          "en": "source to warehouse",
+          "pt": "da origem ao warehouse"
+        }
+      },
+      {
+        "value": {
+          "en": "1.7 bn+",
+          "pt": "1,7 bi+"
+        },
+        "label": {
+          "en": "legacy rows retired after count-verified backups",
+          "pt": "linhas legadas aposentadas depois de backup conferido por contagem"
+        }
+      }
+    ]
+  },
   "about": {
-    "title":   { "en": "About Me", "pt": "Sobre Mim" },
+    "title": {
+      "en": "About",
+      "pt": "Sobre"
+    },
     "summary": {
-      "en": "Experienced leader and developer focused on Python, algorithms, and data structures. Proven track record in leading academic and corporate projects, notably the [Passa a Bola](/projects/passa-a-bola) and [Catálogo Unentel](/projects/unentel-catalog) initiatives. Currently serving as a Pre-Sales Intern and Lead Developer at Unentel Distribuição.\n        \n      Areas of interest (Internship and Junior): Data Engineering or related fields.",
-      "pt": "Líder e desenvolvedor focado em Python, TypeScript, algoritmos e estruturas de dados. Histórico comprovado na liderança de projetos acadêmicos e corporativos, notadamente as iniciativas [Passa a Bola](/projects/passa-a-bola) e [Catálogo Unentel](/projects/unentel-catalog). Atuando como Estagiário em Pré-Vendas e Desenvolvedor na Unentel Distribuição.\n      \n        Áreas de interesse (Estágio e Júnior): Engenharia de Dados ou áreas correlatas."
+      "en": "Data engineer in São Paulo. At Amicci (data engineering intern since March 2026) I lead end-to-end modernizations of retail data pipelines on Google Cloud: extraction, a BigQuery medallion (Bronze → Silver → Gold) and the warehouse, orchestrated with Airflow. I care about numbers that match to the exact row, runs that are safe to replay, and costs you can predict.",
+      "pt": "Engenheiro de dados em São Paulo. Na Amicci (estágio em engenharia de dados desde março de 2026), lidero modernizações ponta a ponta de pipelines de dados de varejo no Google Cloud: extração, medalhão no BigQuery (Bronze → Prata → Ouro) e warehouse, orquestrados com Airflow. Gosto de número que bate na linha exata, execução que pode rodar de novo sem risco e custo previsível."
     }
   },
   "skills": {
-    "title": { "en": "Technical Skills", "pt": "Habilidades Técnicas" },
+    "title": {
+      "en": "Stack",
+      "pt": "Stack"
+    },
     "categories": [
       {
-        "name": { "en": "Development", "pt": "Desenvolvimento" },
+        "name": {
+          "en": "Cloud & data platform",
+          "pt": "Nuvem e plataforma de dados"
+        },
         "items": [
-          { "name": "Python",   "url": "https://www.python.org/" },
-          { "name": "Pandas",   "url": "https://pandas.pydata.org/" },
-          { "name": "PySpark",  "url": "https://spark.apache.org/docs/latest/api/python/index.html" },
-          { "name": "API Rest" }
+          {
+            "name": "Google Cloud"
+          },
+          {
+            "name": "BigQuery"
+          },
+          {
+            "name": "Cloud Storage"
+          },
+          {
+            "name": "Cloud Composer"
+          },
+          {
+            "name": "Dataform"
+          },
+          {
+            "name": "Dataproc · PySpark (legacy, modernized)"
+          },
+          {
+            "name": "Snowflake (extraction source)"
+          }
         ]
       },
       {
-        "name": { "en": "Databases", "pt": "Banco de Dados" },
+        "name": {
+          "en": "Orchestration & modeling",
+          "pt": "Orquestração e modelagem"
+        },
         "items": [
-          { "name": "PostgreSQL", "url": "https://www.postgresql.org/" },
-          { "name": "Firebase",   "url": "https://firebase.google.com/" },
-          { "name": "MongoDB",    "url": "https://www.mongodb.com/" },
-          { "name": "Supabase",   "url": "https://supabase.com/" }
+          {
+            "name": "Apache Airflow"
+          },
+          {
+            "name": "medallion architecture"
+          },
+          {
+            "name": "incremental MERGE"
+          },
+          {
+            "name": "partitioning"
+          },
+          {
+            "name": "deduplication"
+          },
+          {
+            "name": "data contracts"
+          }
         ]
       },
       {
-        "name": { "en": "Tools", "pt": "Ferramentas" },
+        "name": {
+          "en": "Languages & databases",
+          "pt": "Linguagens e bancos"
+        },
         "items": [
-          { "name": "Git",      "url": "https://git-scm.com/" },
-          { "name": "Docker",   "url": "https://www.docker.com/" },
-          { "name": "DBeaver",  "url": "https://dbeaver.io/" },
-          { "name": "dbt",      "url": "https://www.getdbt.com/" },
-          { "name": "Excel",    "url": "https://www.microsoft.com/en/microsoft-365" },
-          { "name": "Power BI", "url": "https://www.microsoft.com/en/microsoft-365" }
+          {
+            "name": "SQL"
+          },
+          {
+            "name": "Python"
+          },
+          {
+            "name": "TypeScript"
+          },
+          {
+            "name": "PostgreSQL"
+          }
+        ]
+      },
+      {
+        "name": {
+          "en": "Quality & governance",
+          "pt": "Qualidade e governança"
+        },
+        "items": [
+          {
+            "name": "reconciliation & parity checks"
+          },
+          {
+            "name": "ADRs"
+          },
+          {
+            "name": "CI documentation linter"
+          },
+          {
+            "name": "GitHub Actions"
+          }
+        ]
+      },
+      {
+        "name": {
+          "en": "AI tooling",
+          "pt": "Ferramentas de IA"
+        },
+        "items": [
+          {
+            "name": "Claude Code"
+          },
+          {
+            "name": "custom skills"
+          },
+          {
+            "name": "MCP"
+          },
+          {
+            "name": "virtual-agent training (Zoom)"
+          }
         ]
       }
     ]
   },
   "experience": {
-    "title": { "en": "Experience", "pt": "Experiência" },
+    "title": {
+      "en": "Experience",
+      "pt": "Experiência"
+    },
     "jobs": [
       {
-        "company":  "Unentel Distribuição",
-        "period":   "Oct/2025 – Present",
-        "url":      "https://unentel.com.br/",
-        "logo":     "/images/experience/unentel_logo.png",
-        "location": { "en": "São Paulo, SP (Hybrid)", "pt": "São Paulo, SP (Híbrido)" },
-        "role":     { "en": "Pre-Sales & Lead Developer", "pt": "Pré-Vendas e Lead Developer" },
+        "company": "Amicci",
+        "period": "Mar/2026 – Present",
+        "url": "https://www.amicci.com.br/",
+        "location": {
+          "en": "São Paulo, SP",
+          "pt": "São Paulo, SP"
+        },
+        "role": {
+          "en": "Data Engineer Intern",
+          "pt": "Estagiário de Engenharia de Dados"
+        },
+        "description": {
+          "en": "I lead end-to-end modernizations of the pipelines that turn raw sales, stock and purchase feeds from **10+ retail chains** into a governed warehouse on Google Cloud: extraction, a BigQuery medallion (Bronze → Silver → Gold) and the warehouse, orchestrated with **Apache Airflow** on Cloud Composer.\n\n**- Scale:** 25 bn+ rows in the Bronze layer of the pipelines I lead (4.3 TB+), 130 M+ rows landed per day, source to warehouse in under 30 minutes, 97%+ run success across 34 production DAGs (last 30 days).\n\n**- Data quality:** ~2.8 bn rows reconciled to the exact row at go-live; 4 [silent inflation bugs](/projects/silent-inflation) found and fixed in legacy sales data.\n\n**- Standards:** 21 of ~70 cross-cutting ADRs plus 200+ client-level ones, a CI documentation linter and the team's Claude Code skill for client data integration.",
+          "pt": "Lidero modernizações ponta a ponta dos pipelines que transformam dados brutos de venda, estoque e compra de **10+ redes de varejo** num warehouse governado no Google Cloud: extração, medalhão no BigQuery (Bronze → Prata → Ouro) e warehouse, orquestrados com **Apache Airflow** no Cloud Composer.\n\n**- Escala:** 25 bi+ linhas na camada Bronze dos pipelines que lidero (4,3 TB+), 130 mi+ linhas novas por dia, da origem ao warehouse em menos de 30 minutos, 97%+ de execuções com sucesso em 34 DAGs de produção (últimos 30 dias).\n\n**- Qualidade de dados:** ~2,8 bi de linhas conferidas na linha exata na virada; 4 [bugs silenciosos de inflação](/projects/silent-inflation) achados e corrigidos em dados legados de venda.\n\n**- Padrões:** 21 de ~70 ADRs transversais e 200+ de cliente, um linter de documentação no CI e a skill de Claude Code do time para integração de dados de clientes."
+        },
+        "skills": [
+          "BigQuery",
+          "Apache Airflow",
+          "Cloud Composer",
+          "SQL",
+          "Python",
+          "Cloud Storage",
+          "Dataform",
+          "GitHub Actions"
+        ]
+      },
+      {
+        "company": "Unentel Distribuição",
+        "period": "Oct/2025 – Mar/2026",
+        "url": "https://unentel.com.br/",
+        "logo": "/images/experience/unentel_logo.png",
+        "location": {
+          "en": "São Paulo, SP (Hybrid)",
+          "pt": "São Paulo, SP (Híbrido)"
+        },
+        "role": {
+          "en": "Pre-Sales & Lead Developer",
+          "pt": "Pré-Vendas e Lead Developer"
+        },
         "description": {
           "en": "Designed and deployed a [centralized data platform](/projects/unentel-catalog) consolidating [[20,000]]+ **SKUs** into a single source of truth, eliminating data fragmentation across sales operations.\n\n**- Data Engineering & ETL:** Architected robust **ETL** pipelines using **TypeScript** and **SQL** to ingest raw vendor data. Implemented **fuzzy entity resolution** and normalization logic in **PostgreSQL** to automatically deduplicate manufacturers and SKUs, ensuring **high data integrity**. Implemented **CI/CD (GitHub Actions, Vercel)**.\n\n**- Search Engine Optimization:** __Engineered a Hybrid Search system__ combining **Full-Text Search (FTS)** with **Trigram (pg_trgm)** similarity. __Implemented Synonym logic__. **Achieved sub-**[[200]]**ms response times on complex search queries**.\n\n**- Analytics & Telemetry:** Implemented a **telemetry pipeline** within the database, converting to a dashboard, to capture high-volume search logs and \"zero-result\" queries, __enabling data-driven decisions__ on catalog expansion and future trainings.\n\n**- Business Impact:** **Reduced BoMs preparation time by ~**[[90]]**%** when compared to manual spreadsheet processes and __increased quote accuracy by centralizing technical specifications__.\n\n**- AI and Agents:** **Zoom's AI and Virtual Agent training**, using **Prompt Engineering**, FAQ correlation, and documentation. Daily use of code assistants and agents (**Gemini CLI**, **Claude Code**, **MCP**) for **productivity increase**, achieving **feature delivery ~4x faster**, and facilitating/preventing manual work.",
           "pt": "Projetei e implementei uma [plataforma de dados centralizada](/projects/unentel-catalog) consolidando mais de [[20,000]] **SKUs** em uma única fonte de verdade, eliminando a fragmentação de dados nas operações de vendas.\n\n**- Engenharia de Dados e ETL:** Desenvolvi pipelines de **ETL** robustos usando **TypeScript** e **SQL** para ingerir dados brutos de fornecedores. Implementei **fuzzy entity resolution** e normalização em **PostgreSQL** para desduplicar automaticamente fabricantes e SKUs, garantindo **alta integridade de dados**. Implementei **CI/CD (GitHub Actions, Vercel)**.\n\n**- Otimização de Buscas:** __Desenvolvi um sistema de busca híbrido__ que combina **Full-Text Search (FTS)** com correspondência aproximada **(pg_trgm)**. __Implementei lógica de sinônimos__. Obtive **tempos de resposta abaixo de** [[200]]** ms** em consultas de busca complexas.\n\n**- Análise e Telemetria:** Implementei um **pipeline de telemetria** dentro do banco de dados, convertendo-o a um dashboard, para capturar logs de pesquisa de alto volume e consultas \"sem resultado\", __permitindo decisões baseadas em dados__ sobre expansão de catálogo e treinamentos futuros.\n\n**- Impacto nos Negócios:** **Reduzi o tempo de preparação de BoMs em cerca de ~**[[90]]**%** quando comparado a processos manuais de planilhas e __aumentei a precisão das cotações centralizando especificações técnicas__.\n\n**- IA e Agentes:** **Treinamento de IA e Agente Virtual da Zoom**, usando **Engenharia de Prompt**, correlação de FAQ e documentação. Uso diário de assistentes de código e agentes (**Gemini CLI**, **Claude Code**, **MCP**) para **aumento de produtividade**, alcançando **entrega de funcionalidades ~4x mais rápida**, e facilitando/prevenindo trabalho manual."
         },
-        "skills": ["PostgreSQL", "TypeScript", "Supabase", "Pipelines", "Data Analytics", "AI Agents", "Data Engineering", "Prompt Engineering", "AI Integration", "SQL", "ETL"]
+        "skills": [
+          "PostgreSQL",
+          "TypeScript",
+          "Supabase",
+          "Pipelines",
+          "Data Analytics",
+          "AI Agents",
+          "Data Engineering",
+          "Prompt Engineering",
+          "AI Integration",
+          "SQL"
+        ]
       },
       {
-        "company":  "FIAP",
-        "period":   "Mar/2025 – Oct/2025",
-        "url":      "https://www.fiap.com.br/",
-        "logo":     "/images/experience/fiap_logo.png",
-        "location": { "en": "São Paulo, SP (Hybrid)", "pt": "São Paulo, SP (Híbrido)" },
-        "role":     { "en": "Technical Leader (Academic Project)", "pt": "Líder Técnico (Projeto Acadêmico)" },
+        "company": "FIAP",
+        "period": "Mar/2025 – Oct/2025",
+        "url": "https://www.fiap.com.br/",
+        "logo": "/images/experience/fiap_logo.png",
+        "location": {
+          "en": "São Paulo, SP (Hybrid)",
+          "pt": "São Paulo, SP (Híbrido)"
+        },
+        "role": {
+          "en": "Technical Leader (Academic Project)",
+          "pt": "Líder Técnico (Projeto Acadêmico)"
+        },
         "description": {
           "en": "**Technical lead** in the development of the MVP for [Passa a Bola](/projects/passa-a-bola), a cross-platform application built with **Flutter(Dart)** and integrated with **Firebase/Cloud Firestore**. The project aims to professionalize and bring visibility to the women's football ecosystem by connecting athletes, clubs, and fans on a single platform — featuring __secure authentication, real-time database management, and integration with match APIs__.\n\n**Main responsibilities:**\n- Data modeling in **Cloud Firestore** and application architecture.\n- Integration with a public API for automatic updates of matches and players.\n- Implementation of authentication using **Firebase Auth** and database security rules.\n- Leadership and organization of the team and project workflow.\n\n**Key indicators and results:**\n- **MVP delivered** with __full integration__ (Login/Sign-up, Homepage, Profile, Championships, Admin Panel, Geolocation, Cloud integration, and Multi-factor Authentication).\n- **Reduced up to **[[70]]**% of manual work** for clubs in data collection and consolidation (compared to spreadsheet-based processes) by automating ingestion and centralizing records.",
           "pt": "**Liderança técnica** do desenvolvimento do MVP do [Passa a Bola](/projects/passa-a-bola), um aplicativo multiplataforma construído com **Flutter (Dart)** e integrado com **Firebase/Cloud Firestore**. O projeto visa profissionalizar e trazer visibilidade ao ecossistema do futebol feminino conectando atletas, clubes e fãs em uma única plataforma — com __autenticação segura, gerenciamento de banco de dados em tempo real e integração com APIs de partidas__.\n\n            **Principais responsabilidades:**\n            - Modelagem de dados no **Cloud Firestore** e arquitetura da aplicação.\n            - Integração com API pública para atualizações automáticas de partidas e jogadores.\n            - Implementação de autenticação usando **Firebase Auth** e regras de segurança de banco de dados.\n            - Liderança e organização da equipe e fluxo de trabalho do projeto.\n\n            **Indicadores e resultados:**\n            - **MVP entregue** com __integração total__ (Login/Cadastro, Página Inicial, Perfil, Campeonatos, Painel Administrativo, Geolocalização, Integração em Nuvem e Autenticação Multifator).\n            - **Redução de até **[[70]]**% do trabalho manual** para clubes na coleta e consolidação de dados (comparado a processos baseados em planilhas) automatizando a ingestão e centralizando registros."
         },
-        "skills": ["Flutter", "Dart", "Firebase", "Git", "Team Leadership"]
+        "skills": [
+          "Flutter",
+          "Dart",
+          "Firebase",
+          "Git",
+          "Team Leadership"
+        ]
       }
     ]
   },
   "projects": {
-    "title":    { "en": "Featured Projects",  "pt": "Projetos em Destaque" },
-    "viewMore": { "en": "View More Projects", "pt": "Ver Mais Projetos" },
-    "viewLess": { "en": "Show Less",          "pt": "Mostrar Menos" },
-    "backToProjects": { "en": "Back to Projects", "pt": "Voltar aos Projetos" },
-    "overview":       { "en": "Overview",         "pt": "Visão Geral" },
-    "keyFeatures":    { "en": "Key Features",     "pt": "Funcionalidades" },
-    "gallery":        { "en": "Gallery",          "pt": "Galeria" },
-    "techStack":      { "en": "Tech Stack",       "pt": "Tecnologias" },
-    "liveDemo":       { "en": "Live Demo",        "pt": "Demo ao Vivo" },
+    "title": {
+      "en": "Selected work",
+      "pt": "Trabalhos selecionados"
+    },
+    "viewMore": {
+      "en": "View More Projects",
+      "pt": "Ver Mais Projetos"
+    },
+    "viewLess": {
+      "en": "Show Less",
+      "pt": "Mostrar Menos"
+    },
+    "backToProjects": {
+      "en": "Back to Projects",
+      "pt": "Voltar aos Projetos"
+    },
+    "overview": {
+      "en": "Overview",
+      "pt": "Visão Geral"
+    },
+    "keyFeatures": {
+      "en": "Key Features",
+      "pt": "Funcionalidades"
+    },
+    "gallery": {
+      "en": "Gallery",
+      "pt": "Galeria"
+    },
+    "techStack": {
+      "en": "Tech Stack",
+      "pt": "Tecnologias"
+    },
+    "liveDemo": {
+      "en": "Live Demo",
+      "pt": "Demo ao Vivo"
+    },
     "items": [
       {
+        "slug": "retail-pipelines",
+        "kind": "case-study",
+        "org": "Amicci",
+        "title": {
+          "en": "Modernizing data pipelines end to end",
+          "pt": "Modernizando pipelines de dados de ponta a ponta"
+        },
+        "description": {
+          "en": "From extraction to warehouse on Google Cloud: a BigQuery medallion orchestrated by Airflow, with ~2.8 bn rows reconciled to the exact row at go-live.",
+          "pt": "Da extração ao warehouse no Google Cloud: um medalhão no BigQuery orquestrado pelo Airflow, com ~2,8 bi de linhas conferidas na linha exata na virada."
+        },
+        "fullDescription": {
+          "en": [
+            "**Problem.** Each of the 10+ retail chains delivers data its own way: client APIs that push files, ERPs and buckets pulled on a schedule, invoice XML, a legacy database. The legacy pipelines ran on PySpark/Delta Lake clusters in Dataproc.",
+            "**Approach.** I lead the modernization of each pipeline end to end: extraction, a BigQuery medallion (Bronze → Silver → Gold) and the warehouse, in pure SQL, orchestrated by Apache Airflow on Cloud Composer, with one DAG per layer plus one orchestrator.",
+            "**Decisions.** Bronze is append-only and stamps every load, so we can always prove what a client sent and when. Silver keeps one row per business key; Gold uses the same names for every client. Incremental MERGE means no table is rebuilt from scratch, and loads are sliced by ingestion recency, never by a \"last 30 days\" window, so late data is never lost. Every decision is recorded as an ADR.",
+            "**Result.** The pipelines I lead hold 25 bn+ rows in Bronze (4.3 TB+) and land 130 M+ rows a day, from source to warehouse in under 30 minutes, with 97%+ run success across 34 production DAGs (last 30 days). At go-live, ~2.8 bn rows were reconciled to the exact row between the layers and the warehouse, and 1.7 bn+ legacy rows (100+ tables) were retired after count-verified backups. One rebuilt pipeline cut lake processing by 34% in bytes and 75% in slot-hours. I was part of the team whose legacy-pipeline modernization saves R$ 30k+ a month."
+          ],
+          "pt": [
+            "**Problema.** Cada uma das 10+ redes de varejo entrega dados de um jeito: API do cliente que empurra arquivo, ERP e bucket puxados em horário marcado, XML de nota fiscal, banco legado. Os pipelines legados rodavam em clusters PySpark/Delta Lake no Dataproc.",
+            "**Abordagem.** Lidero a modernização de cada pipeline de ponta a ponta: extração, medalhão no BigQuery (Bronze → Prata → Ouro) e warehouse, em SQL puro, orquestrados pelo Apache Airflow no Cloud Composer, com uma DAG por camada mais uma orquestradora.",
+            "**Decisões.** A Bronze só recebe INSERT e carimba cada carga, para sempre dar para provar o que o cliente mandou e quando. A Prata guarda uma linha por chave de negócio; a Ouro usa os mesmos nomes para todo cliente. Com MERGE incremental, nenhuma tabela é reconstruída do zero, e as cargas são recortadas por recência de ingestão, nunca por \"últimos 30 dias\", para dado atrasado não se perder. Toda decisão fica registrada em ADR.",
+            "**Resultado.** Os pipelines que lidero têm 25 bi+ linhas na Bronze (4,3 TB+) e recebem 130 mi+ linhas por dia, da origem ao warehouse em menos de 30 minutos, com 97%+ de execuções com sucesso em 34 DAGs de produção (últimos 30 dias). Na virada, ~2,8 bi de linhas foram conferidas na linha exata entre as camadas e o warehouse, e 1,7 bi+ de linhas legadas (100+ tabelas) foram aposentadas depois de backup conferido por contagem. Um pipeline reconstruído reduziu o processamento no lake em 34% nos bytes e 75% nos slot-hours. Fiz parte do time cuja modernização de pipelines legados economiza R$ 30k+ por mês."
+          ]
+        },
+        "features": {
+          "en": [
+            "Append-only Bronze, incremental MERGE in Silver and Gold, no full rebuilds.",
+            "One DAG per layer plus one orchestrator, pure SQL, no Spark cluster.",
+            "Loads sliced by ingestion recency, so late data is never lost.",
+            "Exact-row parity checked between the layers and the warehouse at go-live.",
+            "Every decision recorded as an ADR."
+          ],
+          "pt": [
+            "Bronze só com INSERT, MERGE incremental na Prata e na Ouro, sem rebuild completo.",
+            "Uma DAG por camada mais uma orquestradora, SQL puro, sem cluster Spark.",
+            "Cargas recortadas por recência de ingestão, para dado atrasado não se perder.",
+            "Paridade na linha exata conferida entre as camadas e o warehouse na virada.",
+            "Toda decisão registrada em ADR."
+          ]
+        },
+        "metrics": [
+          {
+            "value": {
+              "en": "25 bn+",
+              "pt": "25 bi+"
+            },
+            "label": {
+              "en": "rows in Bronze (4.3 TB+)",
+              "pt": "linhas na Bronze (4,3 TB+)"
+            }
+          },
+          {
+            "value": {
+              "en": "~2.8 bn",
+              "pt": "~2,8 bi"
+            },
+            "label": {
+              "en": "rows reconciled at go-live",
+              "pt": "linhas conferidas na virada"
+            }
+          },
+          {
+            "value": {
+              "en": "< 30 min",
+              "pt": "< 30 min"
+            },
+            "label": {
+              "en": "source to warehouse",
+              "pt": "da origem ao warehouse"
+            }
+          },
+          {
+            "value": {
+              "en": "97%+",
+              "pt": "97%+"
+            },
+            "label": {
+              "en": "run success, 34 DAGs, last 30 days",
+              "pt": "de sucesso, 34 DAGs, últimos 30 dias"
+            }
+          }
+        ],
+        "tech": [
+          "BigQuery",
+          "Apache Airflow",
+          "Cloud Composer",
+          "Cloud Storage",
+          "SQL",
+          "Python"
+        ],
+        "github": null,
+        "link": null
+      },
+      {
+        "slug": "silent-inflation",
+        "kind": "case-study",
+        "org": "Amicci",
+        "title": {
+          "en": "Catching silent data inflation",
+          "pt": "Pegando inflação silenciosa nos dados"
+        },
+        "description": {
+          "en": "Four bugs that made legacy sales look bigger than they were, found by reconciling the layers row by row.",
+          "pt": "Quatro bugs que faziam a venda legada parecer maior do que era, achados conferindo as camadas linha a linha."
+        },
+        "fullDescription": {
+          "en": [
+            "**Problem.** During every migration I reconcile each table between the legacy warehouse and the new layers. In legacy sales data, some totals did not match.",
+            "**Approach.** For each gap I quantify it per day and per entity, restrict both sides to the keys they share, and keep digging until the whole difference is tied to one concrete cause.",
+            "**Findings.** An unstable synthetic key left 26.6% of the rows in a legacy sales table as duplicates, carrying 44.3% of its net revenue. An extractor that wrote the same batch more than once inflated monthly sales by 13% to 37%. A legacy warehouse summed a margin percentage as if it were a currency value.",
+            "**Result.** 4 silent inflation bugs found and fixed; the largest overstated historical net sales by 4.28%. The fixes shipped with the migrations; for the duplicate-key case, the business was told before the cutover."
+          ],
+          "pt": [
+            "**Problema.** Em toda migração eu confiro cada tabela entre o warehouse legado e as camadas novas. Nos dados legados de venda, alguns totais não batiam.",
+            "**Abordagem.** Para cada diferença, meço por dia e por entidade, restrinjo os dois lados às chaves em comum e sigo cavando até a diferença inteira estar ligada a uma causa concreta.",
+            "**O que achei.** Uma chave sintética instável deixava 26,6% das linhas de uma tabela de vendas legada como duplicatas, carregando 44,3% da receita líquida. Um extrator que gravava o mesmo lote mais de uma vez inflava a venda mensal de 13% a 37%. Um warehouse legado somava um percentual de margem como se fosse valor em reais.",
+            "**Resultado.** 4 bugs silenciosos de inflação achados e corrigidos; o maior superestimava a venda líquida histórica em 4,28%. As correções entraram com as migrações; no caso da chave duplicada, o negócio foi avisado antes da virada."
+          ]
+        },
+        "features": {
+          "en": [
+            "Gap quantified per day and per entity before any fix.",
+            "Comparison restricted to the keys both sides share.",
+            "A difference counts as explained only when a concrete cause covers all of it.",
+            "Percentages only: no client and no currency value made public."
+          ],
+          "pt": [
+            "Diferença medida por dia e por entidade antes de qualquer correção.",
+            "Comparação restrita às chaves que os dois lados têm.",
+            "Uma diferença só conta como explicada quando uma causa concreta cobre toda ela.",
+            "Só percentuais: nenhum cliente e nenhum valor em reais ficam públicos."
+          ]
+        },
+        "metrics": [
+          {
+            "value": {
+              "en": "4",
+              "pt": "4"
+            },
+            "label": {
+              "en": "silent inflation bugs fixed",
+              "pt": "bugs silenciosos de inflação corrigidos"
+            }
+          },
+          {
+            "value": {
+              "en": "+4.28%",
+              "pt": "+4,28%"
+            },
+            "label": {
+              "en": "largest overstatement of net sales",
+              "pt": "maior superestimativa da venda líquida"
+            }
+          },
+          {
+            "value": {
+              "en": "26.6%",
+              "pt": "26,6%"
+            },
+            "label": {
+              "en": "duplicate rows in one table",
+              "pt": "linhas duplicadas numa tabela"
+            }
+          },
+          {
+            "value": {
+              "en": "44.3%",
+              "pt": "44,3%"
+            },
+            "label": {
+              "en": "of that table's net revenue",
+              "pt": "da receita líquida dessa tabela"
+            }
+          }
+        ],
+        "tech": [
+          "BigQuery",
+          "SQL"
+        ],
+        "github": null,
+        "link": null
+      },
+      {
+        "slug": "change-detection",
+        "kind": "case-study",
+        "org": "Amicci",
+        "title": {
+          "en": "Change-detection extractor",
+          "pt": "Extrator com detecção de mudança"
+        },
+        "description": {
+          "en": "Skips ~70% of extractions by checking, per business date, whether the source actually changed.",
+          "pt": "Pula ~70% das extrações conferindo, por data de negócio, se a origem mudou de fato."
+        },
+        "fullDescription": {
+          "en": [
+            "**Problem.** Extracting every business date on every run re-reads data that has not changed since the last run.",
+            "**Approach.** Before extracting a business date, the extractor compares a cheap signature of the source (row count + hash signature per business date) with the last one stored. Only dates whose signature changed are extracted.",
+            "**Decisions.** Float-precision noise made the hash report false changes; I fixed it so the signature only moves when the data does.",
+            "**Result.** ~70% of extractions are skipped in production."
+          ],
+          "pt": [
+            "**Problema.** Extrair toda data de negócio em toda execução relê dado que não mudou desde a última execução.",
+            "**Abordagem.** Antes de extrair uma data de negócio, o extrator compara uma assinatura barata da origem (contagem de linhas + assinatura hash por data de negócio) com a última guardada. Só as datas cuja assinatura mudou são extraídas.",
+            "**Decisões.** Ruído de precisão de ponto flutuante fazia o hash acusar mudança falsa; corrigi para a assinatura só mudar quando o dado muda.",
+            "**Resultado.** ~70% das extrações são puladas em produção."
+          ]
+        },
+        "features": {
+          "en": [
+            "Row count + hash signature per business date.",
+            "Only changed dates are extracted.",
+            "Float-precision noise removed from the hash.",
+            "~70% of extractions skipped in production."
+          ],
+          "pt": [
+            "Contagem de linhas + assinatura hash por data de negócio.",
+            "Só as datas que mudaram são extraídas.",
+            "Ruído de ponto flutuante removido do hash.",
+            "~70% das extrações puladas em produção."
+          ]
+        },
+        "metrics": [
+          {
+            "value": {
+              "en": "~70%",
+              "pt": "~70%"
+            },
+            "label": {
+              "en": "of extractions skipped",
+              "pt": "das extrações puladas"
+            }
+          }
+        ],
+        "tech": [
+          "Python",
+          "SQL",
+          "BigQuery",
+          "Apache Airflow"
+        ],
+        "github": null,
+        "link": null
+      },
+      {
         "slug": "unentel-catalog",
-        "title":       { "en": "Centralized B2B Catalog Platform",  "pt": "Plataforma de Catálogo B2B Centralizada" },
-        "description": { "en": "Data platform consolidating 20,000+ SKUs, eliminating data fragmentation for the sales and pre-sales teams.", "pt": "Plataforma de dados consolidando mais de 20,000 SKUs, eliminando a fragmentação de dados para as equipes de vendas e pré-vendas." },
+        "title": {
+          "en": "Product catalog platform",
+          "pt": "Plataforma de catálogo de produtos"
+        },
+        "description": {
+          "en": "Data platform consolidating 20,000+ SKUs, eliminating data fragmentation for the sales and pre-sales teams.",
+          "pt": "Plataforma de dados consolidando mais de 20,000 SKUs, eliminando a fragmentação de dados para as equipes de vendas e pré-vendas."
+        },
         "fullDescription": {
           "en": [
             "At __Unentel Distribuição__, data fragmentation across various vendor spreadsheets was a major bottleneck for the sales and pre-sales teams. This project aimed to centralize over **20,000 SKUs** into a single, reliable source of truth.",
@@ -145,24 +670,119 @@
           "/images/projects/unentel-catalog/gallery6catalog.png",
           "/images/projects/unentel-catalog/gallery7catalog.png"
         ],
-        "tech": ["PostgreSQL", "TypeScript", "Supabase", "Pipelines", "Data Analytics", "Data Engineering", "SQL", "ETL"],
+        "tech": [
+          "PostgreSQL",
+          "TypeScript",
+          "Supabase",
+          "Pipelines",
+          "Data Analytics",
+          "Data Engineering",
+          "SQL"
+        ],
         "github": null,
+        "link": null,
+        "kind": "project",
+        "org": "Unentel",
+        "metrics": [
+          {
+            "value": {
+              "en": "20,000+",
+              "pt": "20.000+"
+            },
+            "label": {
+              "en": "SKUs in one searchable source",
+              "pt": "SKUs numa fonte única de busca"
+            }
+          },
+          {
+            "value": {
+              "en": "< 200 ms",
+              "pt": "< 200 ms"
+            },
+            "label": {
+              "en": "search response",
+              "pt": "resposta da busca"
+            }
+          },
+          {
+            "value": {
+              "en": "~90%",
+              "pt": "~90%"
+            },
+            "label": {
+              "en": "less time preparing bills of materials",
+              "pt": "menos tempo para preparar listas de materiais"
+            }
+          }
+        ]
+      },
+      {
+        "slug": "caminho-livre",
+        "kind": "project",
+        "org": "FIAP",
+        "title": {
+          "en": "Caminho Livre",
+          "pt": "Caminho Livre"
+        },
+        "description": {
+          "en": "A collaborative map of unsafe sidewalks in São Paulo; I designed the network architecture.",
+          "pt": "Um mapa colaborativo de calçadas inseguras em São Paulo; eu projetei a arquitetura de rede."
+        },
+        "fullDescription": {
+          "en": [
+            "Caminho Livre is our FIAP Global Solution 2026.2 (CitizenTech) project. Pedestrians report steps, broken sidewalks, dark streets or flooding with a photo, a category and a location; the community confirms or denies each alert, unconfirmed alerts expire after 15 days, and the app suggests a route that avoids them.",
+            "My part was the **network architecture** of the Caminho Livre service post, built in Cisco Packet Tracer: two routers over a serial link, fiber between switches, VLANs that keep the staff, the public Wi-Fi and the servers apart, DHCP, and web and e-mail servers.",
+            "The delivery included the addressing plan, the configuration of every router and switch, communication tests and a video of the services working."
+          ],
+          "pt": [
+            "O Caminho Livre é o nosso projeto da Global Solution 2026.2 da FIAP (CitizenTech). O pedestre avisa degrau, calçada quebrada, rua escura ou alagamento com foto, categoria e local; a comunidade confirma ou nega cada alerta, os não confirmados expiram em 15 dias, e o app sugere uma rota que desvia deles.",
+            "A minha parte foi a **arquitetura de rede** do Posto Caminho Livre, montada no Cisco Packet Tracer: dois roteadores ligados por serial, fibra entre os switches, VLANs que separam a equipe, o Wi-Fi público e os servidores, DHCP, e servidores web e de e-mail.",
+            "A entrega teve plano de endereçamento, a configuração de cada roteador e switch, testes de comunicação e um vídeo com os serviços funcionando."
+          ]
+        },
+        "features": {
+          "en": [
+            "Two routers over a serial link, four switches with fiber.",
+            "VLANs separating staff, public Wi-Fi and servers.",
+            "DHCP, web and e-mail services.",
+            "Addressing plan, full configs and communication tests documented."
+          ],
+          "pt": [
+            "Dois roteadores ligados por serial, quatro switches com fibra.",
+            "VLANs separando equipe, Wi-Fi público e servidores.",
+            "DHCP, serviços web e de e-mail.",
+            "Plano de endereçamento, configurações completas e testes de comunicação documentados."
+          ]
+        },
+        "tech": [
+          "Cisco Packet Tracer",
+          "VLANs",
+          "DHCP",
+          "Routing"
+        ],
+        "github": "https://github.com/RickkCastro/caminho-livre",
         "link": null
       },
       {
         "slug": "passa-a-bola",
-        "title":       { "en": "Passa a Bola", "pt": "Passa a Bola" },
-        "description": { "en": "Cross-platform app to strengthen the women's soccer ecosystem. Reduced manual data collection for client and clubs by ~70%.", "pt": "Aplicativo multiplataforma para fortalecer o ecossistema do futebol feminino. Redução de ~70% na coleta manual de dados para clientes e clubes." },
+        "title": {
+          "en": "Passa a Bola",
+          "pt": "Passa a Bola"
+        },
+        "description": {
+          "en": "Cross-platform app to strengthen the women's football ecosystem, with up to 70% less manual data collection for clubs.",
+          "pt": "Aplicativo multiplataforma para fortalecer o ecossistema do futebol feminino, com até 70% menos coleta manual de dados para os clubes."
+        },
         "fullDescription": {
           "en": [
             "Passa a Bola is a **mobile application** designed to bridge the gap in professionalism for women's soccer as a whole. It serves as a centralized hub for matches, player statistics, team management, among other things.",
             "Leading a team of students, I architected the solution using **Flutter** for a seamless cross-platform experience. The backend is built on **Firebase**, leveraging **Cloud Firestore** for **real-time data synchronization**.",
-            "Some key achievements include: **Automating match updates** with a public sports **API**, **automating data ingestion** and **reducing by around ~70%** the manual workload for club managers and our primary client."
+            "Some key achievements include: **Automating match updates** with a public sports **API**, **automating data ingestion** and **reducing by up to 70%** the manual workload for club managers and our primary client."
           ],
           "pt": [
             "Passa a Bola é um **aplicativo mobile** projetado para preencher a lacuna de profissionalismo no futebol feminino como um todo. Ele serve como um hub centralizado para jogos, estatísticas de jogadores, gerenciamento de equipes, entre outras coisas.",
             "Liderando uma equipe de estudantes, arquitetei a solução usando **Flutter** para uma experiência multiplataforma. O backend é construído no **Firebase**, aproveitando o **Cloud Firestore** para **sincronização de dados em tempo real**.",
-            "Algumas conquistas foram: **Automatizar atualizações de partidas** com uma **API** pública de esportes, **automatizar ingestão de dados** e **reduzir em cerca de ~70%** a carga de trabalho manual para gerentes de clubes e nosso cliente principal."
+            "Algumas conquistas foram: **Automatizar atualizações de partidas** com uma **API** pública de esportes, **automatizar ingestão de dados** e **reduzir em até 70%** a carga de trabalho manual para gerentes de clubes e nosso cliente principal."
           ]
         },
         "features": {
@@ -186,62 +806,94 @@
           "/images/projects/passa-bola/gallery3pab.jpg",
           "/images/projects/passa-bola/gallery4pab.jpg"
         ],
-        "tech": ["Flutter", "Dart", "Firebase", "Git", "Team Leadership"],
+        "tech": [
+          "Flutter",
+          "Dart",
+          "Firebase",
+          "Git",
+          "Team Leadership"
+        ],
         "github": "https://github.com/Caioncaminha/passabola",
-        "link": null
+        "link": null,
+        "kind": "project",
+        "org": "FIAP",
+        "metrics": [
+          {
+            "value": {
+              "en": "up to 70%",
+              "pt": "até 70%"
+            },
+            "label": {
+              "en": "less manual data collection for clubs",
+              "pt": "menos coleta manual de dados para os clubes"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "howIBuild": {
+    "title": {
+      "en": "How I build",
+      "pt": "Como eu construo"
+    },
+    "intro": {
+      "en": "Every pipeline follows the same shape: a BigQuery medallion orchestrated by Airflow, one DAG per layer, pure SQL. Replay-safe runs, history kept, no full rebuilds, predictable cost, errors you can trace.",
+      "pt": "Todo pipeline segue o mesmo desenho: medalhão no BigQuery orquestrado pelo Airflow, uma DAG por camada, SQL puro. Execução que pode rodar de novo sem risco, histórico preservado, sem rebuild completo, custo previsível, erro rastreável."
+    },
+    "diagrams": [
+      {
+        "src": {
+          "en": "/diagrams/en/1-medallion-architecture.png",
+          "pt": "/diagrams/pt/1-arquitetura-medallion.png"
+        },
+        "alt": {
+          "en": "Medallion architecture: sources, Bronze, Silver, Gold and the data warehouse, with what each layer guarantees. Fictional client.",
+          "pt": "Arquitetura medalhão: origens, Bronze, Prata, Ouro e data warehouse, com o que cada camada garante. Cliente fictício."
+        },
+        "caption": {
+          "en": "From a raw client feed to the table the business uses.",
+          "pt": "Do feed cru do cliente à tabela que o negócio usa."
+        }
       },
       {
-        "slug": "portfolio-website",
-        "title":       { "en": "Portfolio Website", "pt": "Portfolio Website" },
-        "description": { "en": "Modern SPA portfolio built with Next.js, Tailwind CSS and Framer Motion. Features i18n (Language Switching) and Dark/Light Mode.", "pt": "Portfólio SPA moderno construído com Next.js, Tailwind CSS e Framer Motion. Possui i18n (Troca de Idioma) e Modo Escuro/Claro." },
-        "fullDescription": {
-          "en": [
-            "This portfolio website was built to showcase my skills and projects in a clean, modern, and accessible way.",
-            "The site is built with **Next.js 14** (App Router) for server-side rendering and performance. Styling is handled by **Tailwind CSS** with a custom 'Purple Aesthetic' theme that supports both **dark and light modes**.",
-            "I implemented a **custom internationalization (i18n) system** using **React Context**, allowing for instant language switching without page reloads."
-          ],
-          "pt": [
-            "Este portfólio foi construído para mostrar minhas habilidades e projetos de forma limpa, moderna e acessível.",
-            "O site é construído com **Next.js 14** (App Router) para renderização do lado do servidor e desempenho. O estilo é gerenciado pelo **Tailwind CSS** com um tema personalizado mais para o roxo que suporta os **modos escuro e claro**.",
-            "Implementei um **sistema de internacionalização (i18n) personalizado** usando **React Context**, permitindo a troca instantânea de idioma sem recarregar a página."
-          ]
+        "src": {
+          "en": "/diagrams/en/2-dag-graph.png",
+          "pt": "/diagrams/pt/2-grafo-dags.png"
         },
-        "features": {
-          "en": [
-            "Responsive Single Page Application (SPA) architecture.",
-            "Custom Dark/Light mode toggle with persistent state.",
-            "Internationalization (i18n) for English and Portuguese.",
-            "Smooth animations using Framer Motion."
-          ],
-          "pt": [
-            "Arquitetura de Single Page Application (SPA) responsiva.",
-            "Alternância entre modo Escuro/Claro com estado persistente.",
-            "Internacionalização (i18n) para Inglês e Português.",
-            "Animações usando Framer Motion."
-          ]
+        "alt": {
+          "en": "DAG graph: an orchestrator fires extraction, Bronze load, Silver + Gold and warehouse DAGs in series. Fictional client.",
+          "pt": "Grafo de DAGs: uma orquestradora dispara extração, carga Bronze, Prata + Ouro e warehouse em série. Cliente fictício."
         },
-        "coverImage": "/images/projects/portfolio-website/coverport.png",
-        "gallery": [
-          "/images/projects/portfolio-website/gallery1port.webp",
-          "/images/projects/portfolio-website/gallery2port.webp",
-          "/images/projects/portfolio-website/gallery3port.png"
-        ],
-        "tech": ["TypeScript", "Next.js", "React", "Tailwind", "Framer Motion"],
-        "github": "https://github.com/Caioncaminha/portfolio",
-        "link": "https://caiocaminha.vercel.app"
+        "caption": {
+          "en": "A day in the life of one client's pipeline.",
+          "pt": "Um dia na vida do pipeline de um cliente."
+        }
       }
     ]
   },
   "education": {
-    "title": { "en": "Education", "pt": "Educação" },
+    "title": {
+      "en": "Education",
+      "pt": "Educação"
+    },
     "items": [
       {
         "institution": "FIAP",
-        "url":    "https://www.fiap.com.br/",
-        "logo":   "/images/experience/fiap_logo.png",
-        "degree":     { "en": "Bachelor's Degree in Software Engineering", "pt": "Bacharelado em Engenharia de Software" },
-        "status":     { "en": "2nd Year",          "pt": "2º Ano" },
-        "graduation": { "en": "Expected Dec/2028", "pt": "Previsão Dez/2028" },
+        "url": "https://www.fiap.com.br/",
+        "logo": "/images/experience/fiap_logo.png",
+        "degree": {
+          "en": "Bachelor's Degree in Software Engineering",
+          "pt": "Bacharelado em Engenharia de Software"
+        },
+        "status": {
+          "en": "2nd Year",
+          "pt": "2º Ano"
+        },
+        "graduation": {
+          "en": "Expected Dec/2028",
+          "pt": "Previsão Dez/2028"
+        },
         "description": {
           "en": "Full-Stack Development, DevSecOps, and Cloud Computing",
           "pt": "Desenvolvimento Full-Stack, DevSecOps e Arquitetura de Computação em Nuvem."
@@ -250,28 +902,91 @@
     ],
     "certifications": [
       {
-        "name":   "Design Thinking - Process",
+        "name": "Design Thinking - Process",
         "issuer": "FIAP",
-        "date":   "2025",
-        "url":    "https://on.fiap.com.br/local/nanocourses/gerar_certificado.php?chave=9b05a54f6b406d9acc63f10719d84694&action=view"
+        "date": "2025",
+        "url": "https://on.fiap.com.br/local/nanocourses/gerar_certificado.php?chave=9b05a54f6b406d9acc63f10719d84694&action=view"
       },
       {
-        "name":   "Big Data",
+        "name": "Big Data",
         "issuer": "FIAP",
-        "date":   "2025",
-        "url":    "https://on.fiap.com.br/local/nanocourses/gerar_certificado.php?chave=7a6df5b93c882404590d19188cc8bf56&action=view"
+        "date": "2025",
+        "url": "https://on.fiap.com.br/local/nanocourses/gerar_certificado.php?chave=7a6df5b93c882404590d19188cc8bf56&action=view"
       }
     ]
   },
   "contact": {
-    "title":        { "en": "Contact Me",     "pt": "Vamos Conversar" },
-    "send":         { "en": "Send Message",   "pt": "Enviar Mensagem" },
-    "availability": {
-      "en": "I'm currently available for internship and junior roles, more specifically in Data Engineering or related fields. Feel free to reach out if you'd like to collaborate or just say hi!",
-      "pt": "Estou atualmente disponível para estágio e júnior, mais especificamente Engenharia de Dados ou áreas correlatas. Sinta-se à vontade para entrar em contato se quiser colaborar ou apenas dar um alô!"
+    "title": {
+      "en": "Contact Me",
+      "pt": "Vamos Conversar"
     },
-    "email":    "caioncaminha@gmail.com",
+    "send": {
+      "en": "Send Message",
+      "pt": "Enviar Mensagem"
+    },
+    "availability": {
+      "en": "Want to talk about data pipelines, BigQuery or Airflow? Write to me.",
+      "pt": "Quer conversar sobre pipelines de dados, BigQuery ou Airflow? É só escrever."
+    },
+    "email": "caioncaminha@gmail.com",
     "linkedin": "https://linkedin.com/in/caionascimentocaminha",
-    "github":   "https://github.com/Caioncaminha"
+    "github": "https://github.com/Caioncaminha"
+  },
+  "audio": {
+    "tracks": []
+  },
+  "ui": {
+    "themeToLight": {
+      "en": "Switch to light theme",
+      "pt": "Mudar para o tema claro"
+    },
+    "themeToDark": {
+      "en": "Switch to dark theme",
+      "pt": "Mudar para o tema escuro"
+    },
+    "language": {
+      "en": "Language",
+      "pt": "Idioma"
+    },
+    "menuOpen": {
+      "en": "Open menu",
+      "pt": "Abrir menu"
+    },
+    "menuClose": {
+      "en": "Close menu",
+      "pt": "Fechar menu"
+    },
+    "player": {
+      "en": "Lo-fi player",
+      "pt": "Player lo-fi"
+    },
+    "play": {
+      "en": "Play",
+      "pt": "Tocar"
+    },
+    "pause": {
+      "en": "Pause",
+      "pt": "Pausar"
+    },
+    "next": {
+      "en": "Next track",
+      "pt": "Próxima faixa"
+    },
+    "volume": {
+      "en": "Volume",
+      "pt": "Volume"
+    },
+    "mute": {
+      "en": "Mute",
+      "pt": "Silenciar"
+    },
+    "unmute": {
+      "en": "Unmute",
+      "pt": "Ativar som"
+    },
+    "dagSuccess": {
+      "en": "DAG run · success",
+      "pt": "DAG run · sucesso"
+    }
   }
 }

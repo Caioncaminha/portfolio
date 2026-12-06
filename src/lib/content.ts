@@ -1,4 +1,4 @@
-import type { RawContent } from "@/types/content";
+import type { RawContent, Metric, UiKey } from "@/types/content";
 
 type Lang = "en" | "pt";
 
@@ -6,21 +6,30 @@ function l(field: { en: string; pt: string }, lang: Lang): string {
   return field[lang];
 }
 
+function metric(m: Metric, lang: Lang) {
+  return { value: l(m.value, lang), label: l(m.label, lang) };
+}
+
 export function getDict(raw: RawContent, lang: Lang) {
   return {
     nav: {
-      about:      l(raw.nav.about, lang),
+      work:       l(raw.nav.work, lang),
+      howIBuild:  l(raw.nav.howIBuild, lang),
       experience: l(raw.nav.experience, lang),
-      projects:   l(raw.nav.projects, lang),
-      education:  l(raw.nav.education, lang),
       contact:    l(raw.nav.contact, lang),
     },
     hero: {
       role:       l(raw.hero.role, lang),
+      headline:   l(raw.hero.headline, lang),
+      badge:      l(raw.hero.badge, lang),
       cta:        l(raw.hero.cta, lang),
       downloadCv: l(raw.hero.downloadCv, lang),
       photo:      raw.hero.photo,
       cvPath:     raw.hero.cvPath[lang],
+    },
+    impact: {
+      title: l(raw.impact.title, lang),
+      items: raw.impact.items.map((m) => metric(m, lang)),
     },
     about: {
       title:   l(raw.about.title, lang),
@@ -58,6 +67,9 @@ export function getDict(raw: RawContent, lang: Lang) {
       liveDemo:       l(raw.projects.liveDemo, lang),
       items: raw.projects.items.map((p) => ({
         slug:            p.slug,
+        kind:            p.kind ?? "project",
+        org:             p.org,
+        metrics:         (p.metrics ?? []).map((m) => metric(m, lang)),
         title:           l(p.title, lang),
         description:     l(p.description, lang),
         fullDescription: p.fullDescription[lang],
@@ -90,6 +102,19 @@ export function getDict(raw: RawContent, lang: Lang) {
       linkedin:     raw.contact.linkedin,
       github:       raw.contact.github,
     },
+    howIBuild: {
+      title: l(raw.howIBuild.title, lang),
+      intro: l(raw.howIBuild.intro, lang),
+      diagrams: raw.howIBuild.diagrams.map((dg) => ({
+        src:     dg.src[lang],
+        alt:     l(dg.alt, lang),
+        caption: l(dg.caption, lang),
+      })),
+    },
+    audio: raw.audio,
+    ui: Object.fromEntries(
+      Object.entries(raw.ui).map(([k, v]) => [k, l(v, lang)]),
+    ) as Record<UiKey, string>,
   };
 }
 

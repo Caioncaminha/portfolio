@@ -51,6 +51,12 @@ function HeroEditor({ data, onChange }: { data: RawContent["hero"]; onChange: (d
       <BiField label="Role" en={data.role.en} pt={data.role.pt}
         onChangeEn={(v) => set({ role: { ...data.role, en: v } })}
         onChangePt={(v) => set({ role: { ...data.role, pt: v } })} rows={2} />
+      <BiField label="Headline" en={data.headline.en} pt={data.headline.pt}
+        onChangeEn={(v) => set({ headline: { ...data.headline, en: v } })}
+        onChangePt={(v) => set({ headline: { ...data.headline, pt: v } })} rows={2} />
+      <BiField label="Badge (now running)" en={data.badge.en} pt={data.badge.pt}
+        onChangeEn={(v) => set({ badge: { ...data.badge, en: v } })}
+        onChangePt={(v) => set({ badge: { ...data.badge, pt: v } })} />
       <BiField label="CTA Button" en={data.cta.en} pt={data.cta.pt}
         onChangeEn={(v) => set({ cta: { ...data.cta, en: v } })}
         onChangePt={(v) => set({ cta: { ...data.cta, pt: v } })} />
@@ -62,6 +68,28 @@ function HeroEditor({ data, onChange }: { data: RawContent["hero"]; onChange: (d
         <Field label="CV Path PT" value={data.cvPath.pt} onChange={(v) => set({ cvPath: { ...data.cvPath, pt: v } })} />
       </div>
       <Field label="Photo Path" value={data.photo} onChange={(v) => set({ photo: v })} />
+    </div>
+  );
+}
+
+function ImpactEditor({ data, onChange }: { data: RawContent["impact"]; onChange: (d: RawContent["impact"]) => void }) {
+  const setItem = (i: number, item: RawContent["impact"]["items"][number]) =>
+    onChange({ ...data, items: data.items.map((x, k) => (k === i ? item : x)) });
+  return (
+    <div className="space-y-6">
+      <BiField label="Title" en={data.title.en} pt={data.title.pt}
+        onChangeEn={(v) => onChange({ ...data, title: { ...data.title, en: v } })}
+        onChangePt={(v) => onChange({ ...data, title: { ...data.title, pt: v } })} />
+      {data.items.map((item, i) => (
+        <div key={i} className="space-y-3 border-t border-border pt-4">
+          <BiField label={`Item ${i + 1} value`} en={item.value.en} pt={item.value.pt}
+            onChangeEn={(v) => setItem(i, { ...item, value: { ...item.value, en: v } })}
+            onChangePt={(v) => setItem(i, { ...item, value: { ...item.value, pt: v } })} />
+          <BiField label={`Item ${i + 1} label`} en={item.label.en} pt={item.label.pt}
+            onChangeEn={(v) => setItem(i, { ...item, label: { ...item.label, en: v } })}
+            onChangePt={(v) => setItem(i, { ...item, label: { ...item.label, pt: v } })} />
+        </div>
+      ))}
     </div>
   );
 }
@@ -318,7 +346,7 @@ function ContactEditor({ data, onChange }: { data: RawContent["contact"]; onChan
 
 // ─── main page ───────────────────────────────────────────────────────────────
 
-const TABS = ["Hero", "About", "Skills", "Experience", "Projects", "Education", "Contact"] as const;
+const TABS = ["Hero", "Impact", "About", "Skills", "Experience", "Projects", "Education", "Contact"] as const;
 type Tab = typeof TABS[number];
 
 export default function AdminPage() {
@@ -404,6 +432,7 @@ export default function AdminPage() {
 
         <div className="bg-card border border-border rounded-2xl p-6">
           {tab === "Hero"       && <HeroEditor       data={content.hero}       onChange={(d) => setContent({ ...content, hero: d })} />}
+          {tab === "Impact"     && <ImpactEditor     data={content.impact}     onChange={(d) => setContent({ ...content, impact: d })} />}
           {tab === "About"      && <AboutEditor      data={content.about}      onChange={(d) => setContent({ ...content, about: d })} />}
           {tab === "Skills"     && <SkillsEditor     data={content.skills}     onChange={(d) => setContent({ ...content, skills: d })} />}
           {tab === "Experience" && <ExperienceEditor data={content.experience} onChange={(d) => setContent({ ...content, experience: d })} />}

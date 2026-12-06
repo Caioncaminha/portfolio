@@ -40,10 +40,10 @@ export function Navbar() {
   });
 
   const links = [
-    { name: dict.nav.about, href: "#about", id: "about" },
+    // provisório até a Task 5 (SiteHeader): aponta para as seções que ainda existem
+    { name: dict.nav.work, href: "#projects", id: "projects" },
+    { name: dict.nav.howIBuild, href: "#skills", id: "skills" },
     { name: dict.nav.experience, href: "#experience", id: "experience" },
-    { name: dict.nav.projects, href: "#projects", id: "projects" },
-    { name: dict.nav.education, href: "#education", id: "education" },
     { name: dict.nav.contact, href: "#contact", id: "contact" },
   ];
 
