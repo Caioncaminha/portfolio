@@ -124,6 +124,7 @@ export interface RawContent {
     gallery: LocalizedField;
     techStack: LocalizedField;
     liveDemo: LocalizedField;
+    notFound: LocalizedField;
     items: Project[];
   };
   education: {

@@ -65,6 +65,7 @@ export function getDict(raw: RawContent, lang: Lang) {
       gallery:        l(raw.projects.gallery, lang),
       techStack:      l(raw.projects.techStack, lang),
       liveDemo:       l(raw.projects.liveDemo, lang),
+      notFound:       l(raw.projects.notFound, lang),
       items: raw.projects.items.map((p) => ({
         slug:            p.slug,
         kind:            p.kind ?? "project",

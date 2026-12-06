@@ -349,28 +349,32 @@
       "pt": "Mostrar Menos"
     },
     "backToProjects": {
-      "en": "Back to Projects",
-      "pt": "Voltar aos Projetos"
+      "en": "Back to work",
+      "pt": "Voltar aos trabalhos"
     },
     "overview": {
       "en": "Overview",
       "pt": "Visão Geral"
     },
     "keyFeatures": {
-      "en": "Key Features",
-      "pt": "Funcionalidades"
+      "en": "Highlights",
+      "pt": "Destaques"
     },
     "gallery": {
       "en": "Gallery",
       "pt": "Galeria"
     },
     "techStack": {
-      "en": "Tech Stack",
+      "en": "Tech stack",
       "pt": "Tecnologias"
     },
     "liveDemo": {
       "en": "Live Demo",
       "pt": "Demo ao Vivo"
+    },
+    "notFound": {
+      "en": "Project not found",
+      "pt": "Projeto não encontrado"
     },
     "items": [
       {
