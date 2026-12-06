@@ -2,76 +2,86 @@
 
 @plugin "tailwindcss-animate";
 
-:root {
-  /* Light Mode - Adjusted for "Soft Purple/Gray" instead of harsh white */
-  --background: #f8f7fa; /* Light gray-purple */
-  --foreground: #1e1b4b; /* Deep dark purple text */
-  
-  --card: #ffffff;
-  --card-foreground: #1e1b4b;
-  
-  --primary: #7e22ce; /* Purple 700 - Slightly darker for better contrast */
-  --primary-foreground: #ffffff;
-  
-  --secondary: #f3e8ff; /* Purple 100 */
-  --secondary-foreground: #581c87; /* Purple 900 */
-  
-  --muted: #f1f5f9; /* Slate 100 */
-  --muted-foreground: #64748b; /* Slate 500 */
-  
-  --accent: #d8b4fe; /* Purple 300 */
-  --accent-foreground: #1e1b4b;
-  
-  --border: #e2e8f0; /* Slate 200 - Visible borders */
+:root, .dark {
+  /* Tokyo Night (escuro, padrão). Valores em src/styles/tokens.ts; tokens.test.ts confere. */
+  --bg: #1a1b26;
+  --bg-deep: #16161e;
+  --surface: #24283b;
+  --border: #292e42;
+  --text: #c0caf5;
+  --text-2: #8f99c5;
+  --muted: #565f89;
+  --blue: #7aa2f7;
+  --cyan: #7dcfff;
+  --purple: #bb9af7;
+  --green: #9ece6a;
+  --bronze: #ff9e64;
+  --silver: #a9b1d6;
+  --gold: #e0af68;
   --radius: 0.75rem;
+  color-scheme: dark;
 }
 
-.dark {
-  /* Dark Mode - Deep Space Purple */
-  --background: #0b0514; /* Very dark purple */
-  --foreground: #f3e8ff; /* Light lavender text */
-  
-  --card: #140a23; /* Darker purple card */
-  --card-foreground: #f3e8ff;
-  
-  --primary: #a855f7; /* Purple 500 */
-  --primary-foreground: #0b0514;
-  
-  --secondary: #2e1065; /* Purple 950 */
-  --secondary-foreground: #d8b4fe;
-  
-  --muted: #1f1136;
-  --muted-foreground: #a3a3a3;
-  
-  --accent: #581c87;
-  --accent-foreground: #f3e8ff;
-  
-  --border: #3b0764; /* Purple 950 */
+.light {
+  /* Tokyo Night Day escurecido até passar no AA */
+  --bg: #e1e2e7;
+  --bg-deep: #d0d5e3;
+  --surface: #eceef3;
+  --border: #c4c8da;
+  --text: #233d7a;
+  --text-2: #495992;
+  --muted: #848cb5;
+  --blue: #1359b7;
+  --cyan: #006485;
+  --purple: #761bec;
+  --green: #4b6431;
+  --bronze: #8d4900;
+  --silver: #52596e;
+  --gold: #715832;
+  color-scheme: light;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-card: var(--card);
-  --color-card-foreground: var(--card-foreground);
-  --color-primary: var(--primary);
-  --color-primary-foreground: var(--primary-foreground);
-  --color-secondary: var(--secondary);
-  --color-secondary-foreground: var(--secondary-foreground);
-  --color-muted: var(--muted);
-  --color-muted-foreground: var(--muted-foreground);
-  --color-accent: var(--accent);
-  --color-accent-foreground: var(--accent-foreground);
+  --color-bg: var(--bg);
+  --color-bg-deep: var(--bg-deep);
+  --color-surface: var(--surface);
   --color-border: var(--border);
+  --color-text: var(--text);
+  --color-text-2: var(--text-2);
+  --color-muted: var(--muted);
+  --color-blue: var(--blue);
+  --color-cyan: var(--cyan);
+  --color-purple: var(--purple);
+  --color-green: var(--green);
+  --color-bronze: var(--bronze);
+  --color-silver: var(--silver);
+  --color-gold: var(--gold);
+
+  /* nomes antigos, para /admin e a página de projeto até serem redesenhados */
+  --color-background: var(--bg);
+  --color-foreground: var(--text);
+  --color-card: var(--surface);
+  --color-card-foreground: var(--text);
+  --color-primary: var(--blue);
+  --color-primary-foreground: var(--bg);
+  --color-secondary: var(--surface);
+  --color-secondary-foreground: var(--text);
+  --color-muted-foreground: var(--text-2);
+  --color-accent: var(--surface);
+  --color-accent-foreground: var(--text);
+
+  --font-sans: var(--font-plex), system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: var(--font-jbm), ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
   --radius-lg: var(--radius);
   --radius-md: calc(var(--radius) - 2px);
   --radius-sm: calc(var(--radius) - 4px);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
