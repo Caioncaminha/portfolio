@@ -987,6 +987,10 @@
     "dagSuccess": {
       "en": "DAG run · success",
       "pt": "DAG run · sucesso"
+    },
+    "runGrid": {
+      "en": "dag runs · last 20",
+      "pt": "dag runs · últimas 20"
     }
   }
 }

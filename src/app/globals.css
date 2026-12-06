@@ -88,3 +88,25 @@ body {
 html {
   scroll-behavior: smooth;
 }
+
+/* Motivos (Task 4): pontos da linha do pipeline e células rodando da grade. */
+.flow-dot {
+  animation: flow linear infinite;
+  will-change: transform, opacity;
+}
+@keyframes flow {
+  0% { transform: translateX(0); opacity: 0; }
+  8% { opacity: 1; }
+  92% { opacity: 1; }
+  100% { transform: translateX(100%); opacity: 0; }
+}
+.pulse {
+  animation: pulse-run 4s ease-in-out infinite;
+}
+@keyframes pulse-run {
+  0%, 100% { fill-opacity: 0.15; }
+  50% { fill-opacity: 0.85; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .flow-dot, .pulse { animation: none; }
+}

@@ -80,7 +80,7 @@ export interface Track {
 
 export type UiKey =
   | "themeToLight" | "themeToDark" | "language" | "menuOpen" | "menuClose"
-  | "player" | "play" | "pause" | "next" | "volume" | "mute" | "unmute" | "dagSuccess";
+  | "player" | "play" | "pause" | "next" | "volume" | "mute" | "unmute" | "dagSuccess" | "runGrid";
 
 export interface RawContent {
   nav: {
