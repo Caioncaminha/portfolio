@@ -3,7 +3,7 @@ import { IBM_Plex_Sans, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { SiteThemeProvider } from "@/components/theme-provider";
 import { LanguageProvider } from "@/context/language-context";
-import { Navbar } from "@/components/layout/Navbar";
+import { SiteHeader } from "@/components/layout/SiteHeader";
 import { Footer } from "@/components/layout/Footer";
 import { SmoothScroll } from "@/components/motion/SmoothScroll";
 
@@ -37,7 +37,7 @@ export default function RootLayout({
         <SiteThemeProvider>
           <LanguageProvider>
             <SmoothScroll>
-              <Navbar />
+              <SiteHeader />
               <main className="min-h-screen">{children}</main>
               <Footer />
             </SmoothScroll>
