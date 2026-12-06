@@ -933,7 +933,43 @@
     "github": "https://github.com/Caioncaminha"
   },
   "audio": {
-    "tracks": []
+    "tracks": [
+      {
+        "title": "Winter Blues",
+        "artist": "HoliznaCC0",
+        "src": "/audio/winter-blues.mp3",
+        "license": "CC0",
+        "creditUrl": "https://freemusicarchive.org/music/holiznacc0/winter-lofi/winter-blues/"
+      },
+      {
+        "title": "Love",
+        "artist": "HoliznaCC0",
+        "src": "/audio/love.mp3",
+        "license": "CC0",
+        "creditUrl": "https://freemusicarchive.org/music/holiznacc0/only-in-the-milky-way-part-1/love-1/"
+      },
+      {
+        "title": "Snow Drift",
+        "artist": "HoliznaCC0",
+        "src": "/audio/snow-drift.mp3",
+        "license": "CC0",
+        "creditUrl": "https://freemusicarchive.org/music/holiznacc0/winter-lofi/snow-drift/"
+      },
+      {
+        "title": "Fire Place",
+        "artist": "HoliznaCC0",
+        "src": "/audio/fire-place.mp3",
+        "license": "CC0",
+        "creditUrl": "https://freemusicarchive.org/music/holiznacc0/winter-lofi/fire-place/"
+      },
+      {
+        "title": "First Snow",
+        "artist": "HoliznaCC0",
+        "src": "/audio/first-snow.mp3",
+        "license": "CC0",
+        "creditUrl": "https://freemusicarchive.org/music/holiznacc0/winter-lofi/first-snowmp3/"
+      }
+    ]
   },
   "ui": {
     "themeToLight": {
@@ -991,6 +1027,10 @@
     "runGrid": {
       "en": "dag runs · last 20",
       "pt": "dag runs · últimas 20"
+    },
+    "music": {
+      "en": "Music",
+      "pt": "Música"
     }
   }
 }

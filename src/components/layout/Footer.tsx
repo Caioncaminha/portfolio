@@ -1,9 +1,11 @@
 "use client";
 
 import { FaGithub, FaLinkedin } from "react-icons/fa";
+import { useLanguage } from "@/context/language-context";
 
 export function Footer() {
   const year = new Date().getFullYear();
+  const { dict, raw } = useLanguage();
 
   return (
     <footer className="bg-muted/30 border-t border-border py-8 mt-20">
@@ -31,6 +33,20 @@ export function Footer() {
         <p className="text-sm text-muted-foreground">
           © {year} Caio Nascimento Caminha.
         </p>
+        {raw.audio.tracks.length > 0 && (
+          <p className="mt-2 text-xs text-muted">
+            {dict.ui.music}:{" "}
+            <a
+              href="https://freemusicarchive.org/music/holiznacc0/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline underline-offset-2 hover:text-text-2"
+            >
+              HoliznaCC0
+            </a>{" "}
+            (CC0)
+          </p>
+        )}
       </div>
     </footer>
   );
