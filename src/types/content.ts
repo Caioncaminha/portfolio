@@ -136,6 +136,8 @@ export interface RawContent {
     title: LocalizedField;
     send: LocalizedField;
     availability: LocalizedField;
+    cvEn: LocalizedField;
+    cvPt: LocalizedField;
     email: string;
     linkedin: string;
     github: string;

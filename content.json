@@ -849,7 +849,7 @@
       {
         "src": {
           "en": "/diagrams/en/1-medallion-architecture.png",
-          "pt": "/diagrams/pt/1-arquitetura-medallion.png"
+          "pt": "/diagrams/en/1-medallion-architecture.png"
         },
         "alt": {
           "en": "Medallion architecture: sources, Bronze, Silver, Gold and the data warehouse, with what each layer guarantees. Fictional client.",
@@ -863,7 +863,7 @@
       {
         "src": {
           "en": "/diagrams/en/2-dag-graph.png",
-          "pt": "/diagrams/pt/2-grafo-dags.png"
+          "pt": "/diagrams/en/2-dag-graph.png"
         },
         "alt": {
           "en": "DAG graph: an orchestrator fires extraction, Bronze load, Silver + Gold and warehouse DAGs in series. Fictional client.",
@@ -879,7 +879,7 @@
   "education": {
     "title": {
       "en": "Education",
-      "pt": "Educação"
+      "pt": "Formação"
     },
     "items": [
       {
@@ -921,8 +921,8 @@
   },
   "contact": {
     "title": {
-      "en": "Contact Me",
-      "pt": "Vamos Conversar"
+      "en": "Contact me",
+      "pt": "Vamos conversar"
     },
     "send": {
       "en": "Send Message",
@@ -931,6 +931,14 @@
     "availability": {
       "en": "Want to talk about data pipelines, BigQuery or Airflow? Write to me.",
       "pt": "Quer conversar sobre pipelines de dados, BigQuery ou Airflow? É só escrever."
+    },
+    "cvEn": {
+      "en": "CV in English",
+      "pt": "Currículo em inglês"
+    },
+    "cvPt": {
+      "en": "CV in Portuguese",
+      "pt": "Currículo em português"
     },
     "email": "caioncaminha@gmail.com",
     "linkedin": "https://linkedin.com/in/caionascimentocaminha",

@@ -17,3 +17,8 @@ test('rodapé em português diz Música', async () => {
   renderIn('pt');
   await waitFor(() => expect(screen.getByText(/Música:/)).toBeInTheDocument());
 });
+
+test('rodapé termina a linha do pipeline em DAG run · success', () => {
+  renderIn('en');
+  expect(screen.getByText('DAG run · success')).toBeInTheDocument();
+});

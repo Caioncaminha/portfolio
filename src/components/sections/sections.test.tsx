@@ -5,6 +5,12 @@ import { Impact } from '@/components/sections/Impact';
 import { Work } from '@/components/sections/Work';
 import { ProjectView } from '@/app/projects/[slug]/ProjectView';
 import ProjectsPage from '@/app/projects/page';
+import Home from '@/app/page';
+import { HowIBuild } from '@/components/sections/HowIBuild';
+import { Experience } from '@/components/sections/Experience';
+import { Contact } from '@/components/sections/Contact';
+import conteudo from '../../../content.json';
+import type { RawContent } from '@/types/content';
 
 function renderIn(lang: 'en' | 'pt', ui: React.ReactNode) {
   localStorage.setItem('language', lang);
@@ -86,4 +92,56 @@ test('/projects redireciona para /#work', () => {
     return;
   }
   throw new Error('não redirecionou');
+});
+
+test('home tem as 6 seções na ordem dos IDs', () => {
+  renderIn('en', <Home />);
+  const ids = [...document.querySelectorAll('section[id]')].map((s) => s.id);
+  expect(ids).toEqual(['home', 'impact', 'work', 'how-i-build', 'experience', 'contact']);
+});
+
+const diagramas = (conteudo as RawContent).howIBuild.diagrams;
+
+test('HowIBuild em inglês mostra os 2 diagramas com src e alt em inglês', () => {
+  renderIn('en', <HowIBuild />);
+  const sec = document.getElementById('how-i-build')!;
+  expect(within(sec).getByRole('heading', { level: 2, name: 'How I build' })).toBeInTheDocument();
+  for (const d of diagramas) {
+    const img = within(sec).getByAltText(d.alt.en);
+    expect(decodeURIComponent(img.getAttribute('src')!)).toContain(d.src.en);
+  }
+  expect(within(sec).getByText('BigQuery')).toBeInTheDocument();
+});
+
+test('HowIBuild em português usa src e alt do português', async () => {
+  renderIn('pt', <HowIBuild />);
+  const sec = document.getElementById('how-i-build')!;
+  await waitFor(() => expect(within(sec).getByAltText(diagramas[0].alt.pt)).toBeInTheDocument());
+  for (const d of diagramas) {
+    expect(decodeURIComponent(within(sec).getByAltText(d.alt.pt).getAttribute('src')!)).toContain(d.src.pt);
+  }
+});
+
+test('Experience: resumo, cargo na Amicci, linha do tempo e formação', () => {
+  renderIn('en', <Experience />);
+  const sec = document.getElementById('experience')!;
+  expect(within(sec).getByText(/^Data engineer in São Paulo\./)).toBeInTheDocument();
+  expect(within(sec).getByRole('heading', { level: 3, name: /^Data Engineer Intern · Amicci/ })).toBeInTheDocument();
+  const empresas = within(sec).getAllByRole('heading', { level: 3 }).map((h) => h.textContent);
+  expect(empresas.slice(0, 3)).toEqual([
+    expect.stringContaining('Data Engineer Intern'),
+    expect.stringContaining('Pre-Sales & Lead Developer'),
+    expect.stringContaining('Technical Leader'),
+  ]);
+  expect(within(sec).getByText("Bachelor's Degree in Software Engineering")).toBeInTheDocument();
+});
+
+test('Contact: e-mail, LinkedIn, GitHub e os 2 CVs', () => {
+  renderIn('en', <Contact />);
+  const sec = document.getElementById('contact')!;
+  expect(within(sec).getByRole('link', { name: 'caioncaminha@gmail.com' })).toHaveAttribute('href', 'mailto:caioncaminha@gmail.com');
+  expect(within(sec).getByRole('link', { name: /LinkedIn/ })).toHaveAttribute('href', 'https://linkedin.com/in/caionascimentocaminha');
+  expect(within(sec).getByRole('link', { name: /GitHub/ })).toHaveAttribute('href', 'https://github.com/Caioncaminha');
+  expect(within(sec).getByRole('link', { name: /CV in English/ })).toHaveAttribute('href', '/cv/en_curriculo_caio_nascimento_caminha.pdf');
+  expect(within(sec).getByRole('link', { name: /CV in Portuguese/ })).toHaveAttribute('href', '/cv/pt_curriculo_caio_nascimento_caminha.pdf');
 });

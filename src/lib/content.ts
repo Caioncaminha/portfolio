@@ -99,6 +99,8 @@ export function getDict(raw: RawContent, lang: Lang) {
       title:        l(raw.contact.title, lang),
       send:         l(raw.contact.send, lang),
       availability: l(raw.contact.availability, lang),
+      cvEn:         l(raw.contact.cvEn, lang),
+      cvPt:         l(raw.contact.cvPt, lang),
       email:        raw.contact.email,
       linkedin:     raw.contact.linkedin,
       github:       raw.contact.github,

@@ -1,6 +1,5 @@
 import React from "react";
 import { cn } from "@/lib/utils";
-import { Counter } from "@/components/ui/counter";
 import Link from "next/link";
 
 interface RichTextProps {
@@ -47,15 +46,12 @@ export function RichText({ text, className }: RichTextProps) {
           );
         }
         if (part.startsWith("[[") && part.endsWith("]]")) {
-            // Strip commas and dots before parsing the number
-            const cleanNumber = part.slice(2, -2).replace(/,/g, '');
-            const value = parseFloat(cleanNumber);
-            
-            if (isNaN(value)) return part;
-
-            return (
-                <Counter key={index} value={value} className="font-bold text-primary" />
-            );
+          // Número em destaque, estático: só o Impact anima contagem.
+          return (
+            <strong key={index} className="font-bold text-primary">
+              {part.slice(2, -2)}
+            </strong>
+          );
         }
         if (part.startsWith("[") && part.includes("](")) {
           const match = part.match(/\[(.*?)\]\((.*?)\)/);
