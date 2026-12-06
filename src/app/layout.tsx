@@ -6,6 +6,7 @@ import { LanguageProvider } from "@/context/language-context";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { Footer } from "@/components/layout/Footer";
 import { SmoothScroll } from "@/components/motion/SmoothScroll";
+import { HeaderPlayer } from "@/components/audio/HeaderPlayer";
 
 const plex = IBM_Plex_Sans({
   variable: "--font-plex",
@@ -37,7 +38,7 @@ export default function RootLayout({
         <SiteThemeProvider>
           <LanguageProvider>
             <SmoothScroll>
-              <SiteHeader />
+              <SiteHeader playerSlot={<HeaderPlayer />} />
               <main className="min-h-screen">{children}</main>
               <Footer />
             </SmoothScroll>
