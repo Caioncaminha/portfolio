@@ -118,8 +118,8 @@
       "pt": "Sobre"
     },
     "summary": {
-      "en": "Data engineer in São Paulo. At Amicci, as a data engineering intern, I lead end-to-end modernizations of retail data pipelines on Google Cloud: extraction, a BigQuery medallion (Bronze → Silver → Gold) and the warehouse, orchestrated with Airflow. I care about numbers that match to the exact row, runs that are safe to replay, and costs you can predict.",
-      "pt": "Engenheiro de dados em São Paulo. Na Amicci, como estagiário de engenharia de dados, lidero modernizações ponta a ponta de pipelines de dados de varejo no Google Cloud: extração, medalhão no BigQuery (Bronze → Prata → Ouro) e warehouse, orquestrados com Airflow. Gosto de número que bate na linha exata, execução que pode rodar de novo sem risco e custo previsível."
+      "en": "Data engineer in São Paulo. At Amicci, as a data engineering intern, I lead end-to-end modernizations of retail data pipelines on Google Cloud: extraction, a BigQuery medallion (Bronze → Silver → Gold) and the warehouse, orchestrated with Airflow.",
+      "pt": "Engenheiro de dados em São Paulo. Na Amicci, como estagiário de engenharia de dados, lidero modernizações ponta a ponta de pipelines de dados de varejo no Google Cloud: extração, medalhão no BigQuery (Bronze → Prata → Ouro) e warehouse, orquestrados com Airflow."
     }
   },
   "skills": {
