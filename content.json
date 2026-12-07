@@ -849,7 +849,7 @@
       {
         "src": {
           "en": "/diagrams/en/1-medallion-architecture.png",
-          "pt": "/diagrams/en/1-medallion-architecture.png"
+          "pt": "/diagrams/pt/1-arquitetura-medallion.png"
         },
         "alt": {
           "en": "Medallion architecture: sources, Bronze, Silver, Gold and the data warehouse, with what each layer guarantees. Fictional client.",
@@ -863,7 +863,7 @@
       {
         "src": {
           "en": "/diagrams/en/2-dag-graph.png",
-          "pt": "/diagrams/en/2-dag-graph.png"
+          "pt": "/diagrams/pt/2-grafo-dags.png"
         },
         "alt": {
           "en": "DAG graph: an orchestrator fires extraction, Bronze load, Silver + Gold and warehouse DAGs in series. Fictional client.",
