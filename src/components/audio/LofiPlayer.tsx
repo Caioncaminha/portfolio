@@ -31,7 +31,8 @@ function Player({ tracks, labels }: { tracks: Track[]; labels: PlayerLabels }) {
     const el = audio.current;
     if (!el) return;
     if (!s.playing) { el.pause(); return; }
-    el.play()?.catch(() => dispatch({ type: 'pause' }));
+    // AbortError = o play() anterior foi interrompido pela troca de faixa; o novo play() segue valendo.
+    el.play()?.catch((e) => { if (e?.name !== 'AbortError') dispatch({ type: 'pause' }); });
   }, [s.playing, s.track]);
 
   useEffect(() => {

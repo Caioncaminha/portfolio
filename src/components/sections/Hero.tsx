@@ -3,7 +3,6 @@
 import Image from "next/image";
 import { HiDownload } from "react-icons/hi";
 import { useLanguage } from "@/context/language-context";
-import { FadeIn } from "@/components/motion/FadeIn";
 import { NowRunning } from "@/components/motifs/NowRunning";
 import { RunGrid } from "@/components/motifs/RunGrid";
 import { PipelineLine } from "@/components/motifs/PipelineLine";
@@ -20,7 +19,7 @@ export function Hero() {
   return (
     <section id="home" className="scroll-mt-14">
       <div className="mx-auto grid max-w-6xl gap-12 px-4 pb-14 pt-14 md:grid-cols-[minmax(0,1fr)_20rem] md:items-center md:gap-16 md:px-6 md:pb-20 md:pt-24 lg:grid-cols-[minmax(0,1fr)_22rem]">
-        <FadeIn>
+        <div>
           <NowRunning label={dict.hero.badge} />
           <h1 className="mt-6 text-5xl font-semibold tracking-tight text-text md:text-7xl">Caio Caminha</h1>
           <p className="mt-3 font-mono text-lg text-blue md:text-xl">{dict.hero.role}</p>
@@ -41,8 +40,8 @@ export function Hero() {
               {dict.hero.cta}
             </a>
           </div>
-        </FadeIn>
-        <FadeIn delay={0.15} className="w-full max-w-xs md:max-w-none">
+        </div>
+        <div className="w-full max-w-xs md:max-w-none">
           <div className="relative aspect-square overflow-hidden rounded-2xl border border-border bg-surface">
             <Image
               src={dict.hero.photo}
@@ -54,7 +53,7 @@ export function Hero() {
             />
           </div>
           <RunGrid caption={dict.ui.runGrid} className="mt-6" />
-        </FadeIn>
+        </div>
       </div>
       <PipelineLine labels={PIPELINE[language]} className="mx-auto max-w-6xl pb-16" />
     </section>

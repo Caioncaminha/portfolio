@@ -1,4 +1,4 @@
-import { render, screen, fireEvent } from '@testing-library/react';
+import { render, screen, fireEvent, act } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { LofiPlayer } from '@/components/audio/LofiPlayer';
 import type { Track } from '@/types/content';
@@ -44,6 +44,18 @@ test('play bloqueado volta para pausado', async () => {
   await user.click(screen.getByRole('button', { name: l.player }));
   await user.click(screen.getByRole('button', { name: l.play }));
   expect(await screen.findByRole('button', { name: l.play })).toBeInTheDocument();
+});
+
+test('próxima faixa durante o carregamento continua tocando (AbortError do play anterior)', async () => {
+  let rejeitar!: (e: unknown) => void;
+  play.mockImplementationOnce(() => new Promise((_, r) => { rejeitar = r; }));
+  const user = userEvent.setup();
+  render(<LofiPlayer tracks={t} labels={l} />);
+  await user.click(screen.getByRole('button', { name: l.player }));
+  await user.click(screen.getByRole('button', { name: l.play }));
+  await user.click(screen.getByRole('button', { name: l.next }));
+  await act(async () => rejeitar(new DOMException('interrupted by a new load request', 'AbortError')));
+  expect(screen.getByRole('button', { name: l.pause })).toBeInTheDocument();
 });
 
 test('erro no áudio volta para pausado', async () => {

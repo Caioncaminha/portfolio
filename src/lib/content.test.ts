@@ -4,12 +4,12 @@ import type { RawContent } from '@/types/content';
 
 const conteudo = raw as unknown as RawContent;
 
-test('todo LocalizedField tem en e pt preenchidos', () => {
+function camposVazios(raiz: unknown): string[] {
   const vazios: string[] = [];
   const andar = (o: unknown, caminho: string) => {
     if (o && typeof o === 'object') {
       const ks = Object.keys(o);
-      if (ks.length === 2 && ks.includes('en') && ks.includes('pt')) {
+      if (ks.includes('en') || ks.includes('pt')) {
         for (const l of ['en', 'pt']) {
           const v = (o as Record<string, unknown>)[l];
           if (typeof v === 'string' ? !v.trim() : !(v as unknown[])?.length) vazios.push(`${caminho}.${l}`);
@@ -17,8 +17,17 @@ test('todo LocalizedField tem en e pt preenchidos', () => {
       } else for (const k of ks) andar((o as Record<string, unknown>)[k], `${caminho}.${k}`);
     }
   };
-  andar(conteudo, 'content');
-  expect(vazios).toEqual([]);
+  andar(raiz, 'content');
+  return vazios;
+}
+
+test('todo LocalizedField tem en e pt preenchidos', () => {
+  expect(camposVazios(conteudo)).toEqual([]);
+});
+
+test('campo com idioma ausente ou vazio é acusado (revisão final)', () => {
+  const quebrado = { hero: { badge: { en: 'x' } }, ui: { player: { en: 'y', pt: '' } }, lista: { pt: ['a'] } };
+  expect(camposVazios(quebrado)).toEqual(['content.hero.badge.pt', 'content.ui.player.pt', 'content.lista.en']);
 });
 
 test.each(['en', 'pt'] as const)('getDict(%s) traz as chaves novas', (l) => {

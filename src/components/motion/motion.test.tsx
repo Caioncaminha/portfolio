@@ -1,13 +1,11 @@
 import { render, screen } from '@testing-library/react';
 import { setReducedMotion } from '@/test/media';
-import { FadeIn } from '@/components/motion/FadeIn';
 import { CountUp } from '@/components/motion/CountUp';
 import { SmoothScroll } from '@/components/motion/SmoothScroll';
 
-test('movimento reduzido: FadeIn e CountUp mostram o final de imediato', () => {
+test('movimento reduzido: CountUp mostra o final de imediato', () => {
   setReducedMotion(true);
-  render(<FadeIn><p>oi</p></FadeIn>); render(<CountUp text="~2.8 bn" />);
-  expect(screen.getByText('oi')).toBeVisible();
+  render(<CountUp text="~2.8 bn" />);
   expect(screen.getByText('~2.8 bn')).toBeInTheDocument();
 });
 

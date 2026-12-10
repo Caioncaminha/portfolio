@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { HiMenu, HiX } from 'react-icons/hi';
 import { useLanguage } from '@/context/language-context';
@@ -12,6 +13,12 @@ import { cn } from '@/lib/utils';
 // IDs de seção da home, na ordem da página.
 const SECTION_IDS = ['home', 'impact', 'work', 'how-i-build', 'experience', 'contact'];
 
+// Na home, âncora comum (o Lenis cuida da rolagem). Fora dela, Link de volta para a seção:
+// navegação no cliente, sem recarregar a página, para a música não parar.
+function SectionLink({ id, onHome, ...rest }: { id: string; onHome: boolean } & Omit<React.ComponentProps<'a'>, 'href'>) {
+  return onHome ? <a href={`#${id}`} {...rest} /> : <Link href={`/#${id}`} {...rest} />;
+}
+
 export function SiteHeader({ playerSlot }: { playerSlot?: React.ReactNode }) {
   const { dict } = useLanguage();
   const pathname = usePathname();
@@ -19,8 +26,7 @@ export function SiteHeader({ playerSlot }: { playerSlot?: React.ReactNode }) {
   const [open, setOpen] = useState(false);
   const menuButton = useRef<HTMLButtonElement>(null);
 
-  // Fora da home, os links levam de volta para a seção na home.
-  const href = (id: string) => (!pathname || pathname === '/' ? `#${id}` : `/#${id}`);
+  const onHome = !pathname || pathname === '/';
   const links = [
     { id: 'work', label: dict.nav.work },
     { id: 'how-i-build', label: dict.nav.howIBuild },
@@ -43,14 +49,15 @@ export function SiteHeader({ playerSlot }: { playerSlot?: React.ReactNode }) {
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-bg/85 backdrop-blur-md">
       <div className="mx-auto flex h-14 max-w-6xl items-center gap-6 px-4 md:px-6">
-        <a href={href('home')} className="font-semibold tracking-tight text-text hover:text-blue">
+        <SectionLink id="home" onHome={onHome} className="font-semibold tracking-tight text-text hover:text-blue">
           Caio Caminha
-        </a>
+        </SectionLink>
         <nav aria-label="Primary" className="hidden items-center gap-1 md:flex">
           {links.map((l) => (
-            <a
+            <SectionLink
               key={l.id}
-              href={href(l.id)}
+              id={l.id}
+              onHome={onHome}
               aria-current={active === l.id ? 'true' : undefined}
               className={cn(
                 'rounded-md px-3 py-1.5 text-sm transition-colors',
@@ -62,7 +69,7 @@ export function SiteHeader({ playerSlot }: { playerSlot?: React.ReactNode }) {
                 aria-hidden="true"
                 className={cn('mx-auto mt-0.5 block h-px bg-blue transition-all', active === l.id ? 'w-full' : 'w-0')}
               />
-            </a>
+            </SectionLink>
           ))}
         </nav>
         <div className="ml-auto flex items-center gap-2">
@@ -89,14 +96,15 @@ export function SiteHeader({ playerSlot }: { playerSlot?: React.ReactNode }) {
           <ul className="flex flex-col">
             {links.map((l) => (
               <li key={l.id}>
-                <a
-                  href={href(l.id)}
+                <SectionLink
+                  id={l.id}
+                  onHome={onHome}
                   onClick={() => setOpen(false)}
                   aria-current={active === l.id ? 'true' : undefined}
                   className={cn('block py-2.5 text-base', active === l.id ? 'text-text' : 'text-text-2')}
                 >
                   {l.label}
-                </a>
+                </SectionLink>
               </li>
             ))}
           </ul>

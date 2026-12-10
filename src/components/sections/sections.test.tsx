@@ -1,3 +1,4 @@
+import { renderToString } from 'react-dom/server';
 import { render, screen, within, waitFor } from '@testing-library/react';
 import { LanguageProvider } from '@/context/language-context';
 import { Hero } from '@/components/sections/Hero';
@@ -149,4 +150,10 @@ test('Contact: e-mail, LinkedIn, GitHub e os 2 CVs', () => {
   expect(within(sec).getByRole('link', { name: /GitHub/ })).toHaveAttribute('href', 'https://github.com/Caioncaminha');
   expect(within(sec).getByRole('link', { name: /CV in English/ })).toHaveAttribute('href', '/cv/en_curriculo_caio_nascimento_caminha.pdf');
   expect(within(sec).getByRole('link', { name: /CV in Portuguese/ })).toHaveAttribute('href', '/cv/pt_curriculo_caio_nascimento_caminha.pdf');
+});
+
+test('Hero visível já no HTML do servidor, sem opacity:0 (revisão final)', () => {
+  const html = renderToString(<LanguageProvider><Hero /></LanguageProvider>);
+  expect(html).toContain('Caio Caminha');
+  expect(html).not.toMatch(/(?<![-\w])opacity:\s*0(?![.\d])/);
 });
