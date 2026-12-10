@@ -52,30 +52,35 @@ test('Impact em português usa os valores PT', async () => {
   expect(screen.getByRole('heading', { level: 2, name: 'Impacto' })).toBeInTheDocument();
 });
 
-test('Work: 3 estudos de caso e depois os 3 projetos, cada um com link para a própria página', () => {
+test('Work: 2 estudos de caso e depois os 3 projetos, cada um com link para a própria página', () => {
   renderIn('en', <Work />);
   const sec = document.getElementById('work')!;
   expect(within(sec).getByRole('heading', { level: 2, name: 'Selected work' })).toBeInTheDocument();
   const hrefs = within(sec).getAllByRole('link').map((a) => a.getAttribute('href'));
   expect(hrefs).toEqual([
-    '/projects/retail-pipelines', '/projects/silent-inflation', '/projects/change-detection',
+    '/projects/retail-pipelines', '/projects/change-detection',
     '/projects/unentel-catalog', '/projects/caminho-livre', '/projects/passa-a-bola',
   ]);
 });
 
-test('página de silent-inflation: org, título, 26.6% e 44.3%, voltar para /#work', () => {
-  renderIn('en', <ProjectView slug="silent-inflation" />);
-  expect(screen.getByRole('heading', { level: 1, name: 'Catching silent data inflation' })).toBeInTheDocument();
+test('página de retail-pipelines: org, título, 25 bn+ e ~2.8 bn, voltar para /#work', () => {
+  renderIn('en', <ProjectView slug="retail-pipelines" />);
+  expect(screen.getByRole('heading', { level: 1, name: 'Modernizing data pipelines end to end' })).toBeInTheDocument();
   expect(screen.getByText('Amicci')).toBeInTheDocument();
-  expect(screen.getByText('26.6%')).toBeInTheDocument();
-  expect(screen.getByText('44.3%')).toBeInTheDocument();
+  expect(screen.getByText('25 bn+')).toBeInTheDocument();
+  expect(screen.getByText('~2.8 bn')).toBeInTheDocument();
   for (const a of screen.getAllByRole('link', { name: /Back to work/ })) expect(a).toHaveAttribute('href', '/#work');
 });
 
 test('página do projeto em português usa os valores PT', async () => {
-  renderIn('pt', <ProjectView slug="silent-inflation" />);
-  await waitFor(() => expect(screen.getByText('26,6%')).toBeInTheDocument());
-  expect(screen.getByText('44,3%')).toBeInTheDocument();
+  renderIn('pt', <ProjectView slug="retail-pipelines" />);
+  await waitFor(() => expect(screen.getByText('25 bi+')).toBeInTheDocument());
+  expect(screen.getByText('~2,8 bi')).toBeInTheDocument();
+});
+
+test('estudo de caso silent-inflation saiu (pedido do Caio, 2026-12-09)', () => {
+  renderIn('en', <ProjectView slug="silent-inflation" />);
+  expect(screen.getByRole('heading', { level: 1, name: 'Project not found' })).toBeInTheDocument();
 });
 
 test('slug inexistente mostra a mensagem de não encontrado', () => {

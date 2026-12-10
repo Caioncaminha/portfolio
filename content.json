@@ -264,8 +264,8 @@
           "pt": "Estagiário de Engenharia de Dados"
         },
         "description": {
-          "en": "I lead end-to-end modernizations of the pipelines that turn raw sales, stock and purchase feeds from **10+ retail chains** into a governed warehouse on Google Cloud: extraction, a BigQuery medallion (Bronze → Silver → Gold) and the warehouse, orchestrated with **Apache Airflow** on Cloud Composer.\n\n**- Scale:** 25 bn+ rows in the Bronze layer of the pipelines I lead (4.3 TB+), 130 M+ rows landed per day, source to warehouse in under 30 minutes, 97%+ run success across 34 production DAGs (last 30 days).\n\n**- Data quality:** ~2.8 bn rows reconciled to the exact row at go-live; 4 [silent inflation bugs](/projects/silent-inflation) found and fixed in legacy sales data.\n\n**- Standards:** 21 of ~70 cross-cutting ADRs plus 200+ client-level ones, a CI documentation linter and the team's Claude Code skill for client data integration.",
-          "pt": "Lidero modernizações ponta a ponta dos pipelines que transformam dados brutos de venda, estoque e compra de **10+ redes de varejo** num warehouse governado no Google Cloud: extração, medalhão no BigQuery (Bronze → Prata → Ouro) e warehouse, orquestrados com **Apache Airflow** no Cloud Composer.\n\n**- Escala:** 25 bi+ linhas na camada Bronze dos pipelines que lidero (4,3 TB+), 130 mi+ linhas novas por dia, da origem ao warehouse em menos de 30 minutos, 97%+ de execuções com sucesso em 34 DAGs de produção (últimos 30 dias).\n\n**- Qualidade de dados:** ~2,8 bi de linhas conferidas na linha exata na virada; 4 [bugs silenciosos de inflação](/projects/silent-inflation) achados e corrigidos em dados legados de venda.\n\n**- Padrões:** 21 de ~70 ADRs transversais e 200+ de cliente, um linter de documentação no CI e a skill de Claude Code do time para integração de dados de clientes."
+          "en": "I lead end-to-end modernizations of the pipelines that turn raw sales, stock and purchase feeds from 10+ retail chains into a warehouse on Google Cloud: extraction, a BigQuery medallion (Bronze → Silver → Gold) and the warehouse, orchestrated with Apache Airflow on Cloud Composer.\n\n**- Scale:** 25 bn+ rows in the Bronze layer of the pipelines I lead (4.3 TB+), 130 M+ rows landed per day, source to warehouse in under 30 minutes, 97%+ run success across 34 production DAGs (last 30 days).\n\n**- Data quality:** ~2.8 bn rows reconciled to the exact row at go-live.\n\n**- Standards:** 21 of ~70 cross-cutting ADRs plus 200+ client-level ones, a CI documentation linter and the team's Claude Code skill for client data integration.",
+          "pt": "Lidero modernizações ponta a ponta dos pipelines que transformam dados brutos de venda, estoque e compra de 10+ redes de varejo em um warehouse no Google Cloud: extração, medalhão no BigQuery (Bronze → Prata → Ouro) e warehouse, orquestrados com Apache Airflow no Cloud Composer.\n\n**- Escala:** 25 bi+ linhas na camada Bronze dos pipelines que lidero (4,3 TB+), 130 mi+ linhas novas por dia, da origem ao warehouse em menos de 30 minutos, 97%+ de execuções com sucesso em 34 DAGs de produção (últimos 30 dias).\n\n**- Qualidade de dados:** ~2,8 bi de linhas conferidas na linha exata na virada.\n\n**- Padrões:** 21 de ~70 ADRs transversais e 200+ de cliente, um linter de documentação no CI e a skill de Claude Code do time para integração de dados de clientes."
         },
         "skills": [
           "BigQuery",
@@ -293,7 +293,7 @@
         },
         "description": {
           "en": "Designed and shipped a [product catalog platform](/projects/unentel-catalog) that consolidated 20,000+ SKUs from vendor feeds into one searchable source for the sales team.\n\n**- Ingestion:** TypeScript and SQL workflows that extract, normalize and deduplicate raw vendor data into PostgreSQL; CI/CD with GitHub Actions and Vercel.\n\n**- Search:** Full-text and fuzzy search (GIN indexes, pg_trgm, unaccent) answering in under 200 ms.\n\n**- Telemetry:** Search logs and zero-result queries captured in the database to guide catalog expansion and sales training.\n\n**- Impact:** Cut bill-of-materials preparation time by ~90% versus the spreadsheet process, and improved quote accuracy by centralizing technical specs.\n\n**- AI tooling:** Trained a virtual agent for Zoom (prompting, FAQ mapping, documentation). Daily use of Claude Code and Gemini CLI, with feature delivery ~4x faster.\n\n**Pre-sales:** technical consulting for resellers on unified communications and collaboration (UC&C), personal workspace solutions, cybersecurity and networking; video-conferencing projects for resellers and end customers.",
-          "pt": "Projetei e entreguei uma [plataforma de catálogo de produtos](/projects/unentel-catalog) que reuniu 20.000+ SKUs de fornecedores numa fonte única de busca para o time de vendas.\n\n**- Ingestão:** Fluxos em TypeScript e SQL que extraem, normalizam e deduplicam os dados brutos dos fornecedores no PostgreSQL; CI/CD com GitHub Actions e Vercel.\n\n**- Busca:** Busca textual e aproximada (índices GIN, pg_trgm, unaccent) respondendo em menos de 200 ms.\n\n**- Telemetria:** Logs de busca e consultas sem resultado gravados no banco, para orientar a expansão do catálogo e os treinamentos de vendas.\n\n**- Impacto:** Redução de ~90% no tempo de preparo de listas de materiais em relação ao processo em planilha, e cotações mais precisas com as especificações técnicas num lugar só.\n\n**- Ferramentas de IA:** Treinei um agente virtual para o Zoom (prompts, mapeamento de FAQ, documentação). Uso diário de Claude Code e Gemini CLI, com entrega de funcionalidades ~4x mais rápida.\n\n**Pré-vendas:** consultoria técnica para revendas em comunicação unificada e colaboração (UC&C), soluções de estação de trabalho, cibersegurança e redes; projetos de videoconferência para revendas e clientes finais."
+          "pt": "Projetei e entreguei uma [plataforma de catálogo de produtos](/projects/unentel-catalog) que reuniu 20.000+ SKUs de fornecedores em uma fonte única de busca para o time de vendas.\n\n**- Ingestão:** Fluxos em TypeScript e SQL que extraem, normalizam e deduplicam os dados brutos dos fornecedores no PostgreSQL; CI/CD com GitHub Actions e Vercel.\n\n**- Busca:** Busca textual e aproximada (índices GIN, pg_trgm, unaccent) respondendo em menos de 200 ms.\n\n**- Telemetria:** Logs de busca e consultas sem resultado gravados no banco, para orientar a expansão do catálogo e os treinamentos de vendas.\n\n**- Impacto:** Redução de ~90% no tempo de preparo de listas de materiais em relação ao processo em planilha, e cotações mais precisas com as especificações técnicas em um lugar só.\n\n**- Ferramentas de IA:** Treinei um agente virtual para o Zoom (prompts, mapeamento de FAQ, documentação). Uso diário de Claude Code e Gemini CLI, com entrega de funcionalidades ~4x mais rápida.\n\n**Pré-vendas:** consultoria técnica para revendas em comunicação unificada e colaboração (UC&C), soluções de estação de trabalho, cibersegurança e redes; projetos de videoconferência para revendas e clientes finais."
         },
         "skills": [
           "PostgreSQL",
@@ -471,95 +471,6 @@
         "link": null
       },
       {
-        "slug": "silent-inflation",
-        "kind": "case-study",
-        "org": "Amicci",
-        "title": {
-          "en": "Catching silent data inflation",
-          "pt": "Pegando inflação silenciosa nos dados"
-        },
-        "description": {
-          "en": "Four bugs that made legacy sales look bigger than they were, found by reconciling the layers row by row.",
-          "pt": "Quatro bugs que faziam a venda legada parecer maior do que era, achados conferindo as camadas linha a linha."
-        },
-        "fullDescription": {
-          "en": [
-            "**Problem.** During every migration I reconcile each table between the legacy warehouse and the new layers. In legacy sales data, some totals did not match.",
-            "**Approach.** For each gap I quantify it per day and per entity, restrict both sides to the keys they share, and keep digging until the whole difference is tied to one concrete cause.",
-            "**Findings.** An unstable synthetic key left 26.6% of the rows in a legacy sales table as duplicates, carrying 44.3% of its net revenue. An extractor that wrote the same batch more than once inflated monthly sales by 13% to 37%. A legacy warehouse summed a margin percentage as if it were a currency value.",
-            "**Result.** 4 silent inflation bugs found and fixed; the largest overstated historical net sales by 4.28%. The fixes shipped with the migrations; for the duplicate-key case, the business was told before the cutover."
-          ],
-          "pt": [
-            "**Problema.** Em toda migração eu confiro cada tabela entre o warehouse legado e as camadas novas. Nos dados legados de venda, alguns totais não batiam.",
-            "**Abordagem.** Para cada diferença, meço por dia e por entidade, restrinjo os dois lados às chaves em comum e sigo cavando até a diferença inteira estar ligada a uma causa concreta.",
-            "**O que achei.** Uma chave sintética instável deixava 26,6% das linhas de uma tabela de vendas legada como duplicatas, carregando 44,3% da receita líquida. Um extrator que gravava o mesmo lote mais de uma vez inflava a venda mensal de 13% a 37%. Um warehouse legado somava um percentual de margem como se fosse valor em reais.",
-            "**Resultado.** 4 bugs silenciosos de inflação achados e corrigidos; o maior superestimava a venda líquida histórica em 4,28%. As correções entraram com as migrações; no caso da chave duplicada, o negócio foi avisado antes da virada."
-          ]
-        },
-        "features": {
-          "en": [
-            "Gap quantified per day and per entity before any fix.",
-            "Comparison restricted to the keys both sides share.",
-            "A difference counts as explained only when a concrete cause covers all of it.",
-            "Percentages only: no client and no currency value made public."
-          ],
-          "pt": [
-            "Diferença medida por dia e por entidade antes de qualquer correção.",
-            "Comparação restrita às chaves que os dois lados têm.",
-            "Uma diferença só conta como explicada quando uma causa concreta cobre toda ela.",
-            "Só percentuais: nenhum cliente e nenhum valor em reais ficam públicos."
-          ]
-        },
-        "metrics": [
-          {
-            "value": {
-              "en": "4",
-              "pt": "4"
-            },
-            "label": {
-              "en": "silent inflation bugs fixed",
-              "pt": "bugs silenciosos de inflação corrigidos"
-            }
-          },
-          {
-            "value": {
-              "en": "+4.28%",
-              "pt": "+4,28%"
-            },
-            "label": {
-              "en": "largest overstatement of net sales",
-              "pt": "maior superestimativa da venda líquida"
-            }
-          },
-          {
-            "value": {
-              "en": "26.6%",
-              "pt": "26,6%"
-            },
-            "label": {
-              "en": "duplicate rows in one table",
-              "pt": "linhas duplicadas numa tabela"
-            }
-          },
-          {
-            "value": {
-              "en": "44.3%",
-              "pt": "44,3%"
-            },
-            "label": {
-              "en": "of that table's net revenue",
-              "pt": "da receita líquida dessa tabela"
-            }
-          }
-        ],
-        "tech": [
-          "BigQuery",
-          "SQL"
-        ],
-        "github": null,
-        "link": null
-      },
-      {
         "slug": "change-detection",
         "kind": "case-study",
         "org": "Amicci",
@@ -632,16 +543,16 @@
         },
         "fullDescription": {
           "en": [
-            "At __Unentel Distribuição__, data fragmentation across various vendor spreadsheets was a major bottleneck for the sales and pre-sales teams. This project aimed to centralize over **20,000 SKUs** into a single, reliable source of truth.",
-            "I designed and implemented a __robust data pipeline__ using **TypeScript** and **SQL** to extract, normalize, and deduplicate data. The backend relies on a highly optimized **PostgreSQL** database, utilizing __GIN indexes and fuzzy matching extensions__ to ensure search queries return results in **under 200ms**.",
-            "Beyond performance, **data governance and analysis** was a key focus. I implemented __Row Level Security (RLS)__ to ensure sensitive information was only accessible to authorized personnel, in conjunction, used __pg_cron__ to automate scheduled tasks __(Vaccum/Clean)__.",
-            "Additionally, I built a **telemetry pipeline** to capture high-volume search logs and zero-result queries, **enabling data-driven decisions** on catalog expansion and future trainings."
+            "At Unentel Distribuição, data fragmentation across various vendor spreadsheets was a major bottleneck for the sales and pre-sales teams. This project aimed to centralize over 20,000 SKUs into a single, reliable source of truth.",
+            "I designed and implemented a robust data pipeline using TypeScript and SQL to extract, normalize, and deduplicate data. The backend relies on a highly optimized PostgreSQL database, utilizing GIN indexes and fuzzy matching extensions to ensure search queries return results in **under 200ms**.",
+            "Beyond performance, data governance and analysis was a key focus. I implemented Row Level Security (RLS) to ensure sensitive information was only accessible to authorized personnel, in conjunction, used pg_cron to automate scheduled tasks (Vaccum/Clean).",
+            "Additionally, I built a telemetry pipeline to capture high-volume search logs and zero-result queries, enabling data-driven decisions on catalog expansion and future trainings."
           ],
           "pt": [
-            "Na __Unentel Distribuição__, a fragmentação de dados entre várias planilhas de fornecedores era um grande gargalo para as equipes de vendas e pré-vendas. Este projeto visava centralizar mais de **20,000 SKUs** em uma única fonte de verdade confiável.",
-            "Projetei e implementei um __pipeline de dados robusto__ usando **TypeScript** e **SQL** para extrair, normalizar e desduplicar dados. O backend baseia-se em um banco de dados **PostgreSQL** altamente otimizado, utilizando __índices GIN e extensões de correspondência difusa__ para garantir que as consultas de pesquisa retornem resultados em **menos de 200ms**.",
-            "Além do desempenho, **governança e análise de dados** foi um foco principal. Implementei __Row Level Security (RLS)__ para garantir que informações confidenciais de preços fossem acessíveis apenas a pessoal autorizado, em conjunto, utilizei __pg_cron__ para automatizar tarefas agendadas __(Vaccum/Clean)__.",
-            "Adicionalmente, construí um **pipeline de telemetria** para capturar logs de pesquisa de alto volume e consultas sem resultados, **permitindo decisões baseadas em dados** sobre expansão de catálogo e treinamentos futuros."
+            "Na Unentel Distribuição, a fragmentação de dados entre várias planilhas de fornecedores era um grande gargalo para as equipes de vendas e pré-vendas. Este projeto visava centralizar mais de 20,000 SKUs em uma única fonte de verdade confiável.",
+            "Projetei e implementei um pipeline de dados robusto usando TypeScript e SQL para extrair, normalizar e desduplicar dados. O backend baseia-se em um banco de dados PostgreSQL altamente otimizado, utilizando índices GIN e extensões de correspondência difusa para garantir que as consultas de pesquisa retornem resultados em **menos de 200ms**.",
+            "Além do desempenho, governança e análise de dados foi um foco principal. Implementei Row Level Security (RLS) para garantir que informações confidenciais de preços fossem acessíveis apenas a pessoal autorizado, em conjunto, utilizei pg_cron para automatizar tarefas agendadas (Vaccum/Clean).",
+            "Adicionalmente, construí um pipeline de telemetria para capturar logs de pesquisa de alto volume e consultas sem resultados, permitindo decisões baseadas em dados sobre expansão de catálogo e treinamentos futuros."
           ]
         },
         "features": {
@@ -693,7 +604,7 @@
             },
             "label": {
               "en": "SKUs in one searchable source",
-              "pt": "SKUs numa fonte única de busca"
+              "pt": "SKUs em uma fonte única de busca"
             }
           },
           {
@@ -777,14 +688,14 @@
         },
         "fullDescription": {
           "en": [
-            "Passa a Bola is a **mobile application** designed to bridge the gap in professionalism for women's soccer as a whole. It serves as a centralized hub for matches, player statistics, team management, among other things.",
-            "Leading a team of students, I architected the solution using **Flutter** for a seamless cross-platform experience. The backend is built on **Firebase**, leveraging **Cloud Firestore** for **real-time data synchronization**.",
-            "Some key achievements include: **Automating match updates** with a public sports **API**, **automating data ingestion** and **reducing by up to 70%** the manual workload for club managers and our primary client."
+            "Passa a Bola is a mobile application designed to bridge the gap in professionalism for women's soccer as a whole. It serves as a centralized hub for matches, player statistics, team management, among other things.",
+            "Leading a team of students, I architected the solution using Flutter for a seamless cross-platform experience. The backend is built on Firebase, leveraging Cloud Firestore for real-time data synchronization.",
+            "Some key achievements include: Automating match updates with a public sports API, automating data ingestion and **reducing by up to 70%** the manual workload for club managers and our primary client."
           ],
           "pt": [
-            "Passa a Bola é um **aplicativo mobile** projetado para preencher a lacuna de profissionalismo no futebol feminino como um todo. Ele serve como um hub centralizado para jogos, estatísticas de jogadores, gerenciamento de equipes, entre outras coisas.",
-            "Liderando uma equipe de estudantes, arquitetei a solução usando **Flutter** para uma experiência multiplataforma. O backend é construído no **Firebase**, aproveitando o **Cloud Firestore** para **sincronização de dados em tempo real**.",
-            "Algumas conquistas foram: **Automatizar atualizações de partidas** com uma **API** pública de esportes, **automatizar ingestão de dados** e **reduzir em até 70%** a carga de trabalho manual para gerentes de clubes e nosso cliente principal."
+            "Passa a Bola é um aplicativo mobile projetado para preencher a lacuna de profissionalismo no futebol feminino como um todo. Ele serve como um hub centralizado para jogos, estatísticas de jogadores, gerenciamento de equipes, entre outras coisas.",
+            "Liderando uma equipe de estudantes, arquitetei a solução usando Flutter para uma experiência multiplataforma. O backend é construído no Firebase, aproveitando o Cloud Firestore para sincronização de dados em tempo real.",
+            "Algumas conquistas foram: Automatizar atualizações de partidas com uma API pública de esportes, automatizar ingestão de dados e **reduzir em até 70%** a carga de trabalho manual para gerentes de clubes e nosso cliente principal."
           ]
         },
         "features": {
@@ -840,8 +751,8 @@
       "pt": "Como eu construo"
     },
     "intro": {
-      "en": "Every pipeline follows the same shape: a BigQuery medallion orchestrated by Airflow, one DAG per layer, pure SQL. Replay-safe runs, history kept, no full rebuilds, predictable cost, errors you can trace.",
-      "pt": "Todo pipeline segue o mesmo desenho: medalhão no BigQuery orquestrado pelo Airflow, uma DAG por camada, SQL puro. Execução que pode rodar de novo sem risco, histórico preservado, sem rebuild completo, custo previsível, erro rastreável."
+      "en": "Every pipeline follows the same shape: a BigQuery medallion orchestrated by Airflow, one DAG per layer, pure SQL.",
+      "pt": "Todo pipeline segue o mesmo desenho: medalhão no BigQuery orquestrado pelo Airflow, uma DAG por camada, SQL puro."
     },
     "diagrams": [
       {
