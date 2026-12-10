@@ -7,6 +7,7 @@ import { SiteHeader } from "@/components/layout/SiteHeader";
 import { Footer } from "@/components/layout/Footer";
 import { SmoothScroll } from "@/components/motion/SmoothScroll";
 import { HeaderPlayer } from "@/components/audio/HeaderPlayer";
+import raw from "../../content.json";
 
 const plex = IBM_Plex_Sans({
   variable: "--font-plex",
@@ -19,10 +20,14 @@ const jbm = JetBrains_Mono({
   subsets: ["latin"],
 });
 
+const title = "Caio Caminha — Data Engineer";
+
 export const metadata: Metadata = {
-  title: "Caio Caminha",
-  description:
-    "Portfolio of Caio Nascimento Caminha, Software Engineering Student specializing in Data Engineering.",
+  metadataBase: new URL("https://caiocaminha.vercel.app"),
+  title,
+  description: raw.hero.headline.en,
+  openGraph: { title, description: raw.hero.headline.en, url: "/", siteName: "Caio Caminha", type: "website" },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({
